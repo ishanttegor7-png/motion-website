@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- TEMPLATE 02 · Signal · live WebGL shader-gradient hero · AI agency / SaaS / startup / automation studio / tech consultancy -->
+<title>{{BUSINESS_NAME}} · AI automation for {{CITY}} businesses</title>
+<meta name="description" content="{{BUSINESS_NAME}} builds AI call agents, WhatsApp bots and lead follow-up automations for businesses in {{CITY}}. Book a 20-minute call.">
+<link rel="canonical" href="{{SITE_URL}}">
+<meta name="theme-color" content="#07070A">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{BUSINESS_NAME}} · AI automation studio">
+<meta property="og:description" content="AI that answers, books and follows up. Built for {{CITY}} businesses.">
+<meta property="og:image" content="{{OG_IMAGE_URL}}">
+<meta property="og:url" content="{{SITE_URL}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238B6CFF'/%3E%3Cstop offset='1' stop-color='%23FF7A59'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%2307070A'/%3E%3Ccircle cx='32' cy='32' r='14' fill='url(%23g)'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Manrope:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"{{BUSINESS_NAME}}","url":"{{SITE_URL}}","email":"{{EMAIL}}","telephone":"+{{PHONE_E164}}","areaServed":"{{CITY}}"}
+</script>
+<style>
+:root{--bg:#07070A;--bg2:#0F0F14;--ink:#F3F1EA;--muted:#8C8A93;--v:#8B6CFF;--c:#FF7A59;--m:#3EE6C1;--line:rgba(243,241,234,.1);
+--disp:"Syne",system-ui,sans-serif;--sans:"Manrope",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 clamp(15px,1.05vw,17px)/1.6 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--m);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--m);color:#000;padding:8px 12px;z-index:100}.skip:focus{left:8px}
+.wrap{padding-inline:var(--pad);max-width:1440px;margin:0 auto}
+.label{font:400 12px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.only-mob{display:none}@media(max-width:900px){.only-mob{display:inline}.only-desk{display:none}}
+.label b{color:var(--m);font-weight:400}
+h1,h2,h3{font-family:var(--disp);font-weight:700;line-height:.98;letter-spacing:-.03em}
+.grad{background:linear-gradient(90deg,var(--v),var(--c) 55%,var(--m));-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 24px;border-radius:14px;font:600 15px/1 var(--sans);transition:background .3s,border-color .3s,color .3s;will-change:transform}
+.btn-solid{background:var(--ink);color:#0A0A0D}.btn-solid:hover{background:var(--m)}
+.btn-line{border:1px solid rgba(243,241,234,.22);background:rgba(255,255,255,.04);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}.btn-line:hover{border-color:var(--m);color:var(--m)}
+/* nav */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:16px var(--pad);transition:background .4s}
+.nav.scrolled{background:rgba(7,7,10,.7);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.logo{font:800 20px/1 var(--disp);display:flex;gap:10px;align-items:center;white-space:nowrap}
+.logo i{width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,var(--v),var(--c));box-shadow:0 0 18px var(--v)}
+.nav ul{display:flex;gap:30px;list-style:none;font-size:14px;color:var(--muted)}.nav ul a:hover{color:var(--ink)}
+.nav .btn{min-height:42px;padding:0 16px;font-size:14px}
+@media(max-width:860px){.nav ul{display:none}}
+.nav{gap:14px}.logo{min-width:0}.logo span{overflow:hidden;text-overflow:ellipsis}
+@media(max-width:600px){.logo{font-size:16px}.nav .btn{min-height:40px;padding:0 14px;flex:none}}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-block:130px 60px;overflow:hidden;isolation:isolate}
+#shader{position:absolute;inset:0;width:100%;height:100%;z-index:-2;display:block}
+.hero .fallback{position:absolute;inset:0;z-index:-3;background:radial-gradient(60% 60% at 70% 30%,rgba(139,108,255,.55),transparent 60%),radial-gradient(50% 50% at 30% 70%,rgba(255,122,89,.4),transparent 60%),radial-gradient(40% 40% at 80% 80%,rgba(62,230,193,.3),transparent 60%),var(--bg)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(7,7,10,.2),rgba(7,7,10,.05) 40%,var(--bg) 100%)}
+.hero h1{font-size:clamp(46px,8.4vw,140px);max-width:11ch;margin:22px 0 26px}
+.hero .lead{max-width:46ch;font-size:clamp(16px,1.3vw,19px);color:#D7D4DC}
+.rot{display:inline-block;color:var(--m);font-family:var(--mono);font-size:.9em}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.flow{position:absolute;right:var(--pad);bottom:60px;width:min(360px,30vw);padding:18px;border-radius:18px;background:rgba(15,15,20,.55);border:1px solid var(--line);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.flow .row{display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line);font-size:14px;color:var(--muted);transition:color .4s}
+.flow .row:first-of-type{border-top:0}
+.flow .row i{width:8px;height:8px;border-radius:50%;background:var(--muted);flex:none;transition:background .4s,box-shadow .4s}
+.flow .row.on{color:var(--ink)}.flow .row.on i{background:var(--m);box-shadow:0 0 12px var(--m)}
+@media(max-width:980px){.flow{position:relative;right:auto;bottom:auto;width:100%;max-width:420px;margin-top:40px}}
+/* split */
+.sw{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .05em .12em;margin:0 -.05em -.12em}.sw>span{display:inline-block}
+/* marquee */
+.marquee{overflow:hidden;border-block:1px solid var(--line);padding-block:20px;white-space:nowrap;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.marquee .track{display:inline-flex;gap:56px;animation:mq 30s linear infinite;font:600 clamp(18px,2vw,26px)/1 var(--disp);color:var(--muted)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* section head */
+.shead{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(34px,5vw,64px)}
+.shead h2{font-size:clamp(38px,5.4vw,84px);max-width:13ch}
+.shead p{max-width:40ch;color:var(--muted)}
+section.pad{padding-block:clamp(80px,13vh,150px)}
+/* stacking cards */
+.stack{display:grid;gap:22px}
+.scard{position:sticky;top:clamp(80px,12vh,120px);min-height:clamp(340px,52vh,480px);border-radius:28px;padding:clamp(24px,4vw,52px);border:1px solid var(--line);background:linear-gradient(150deg,#15151C,#0C0C11);display:grid;grid-template-columns:auto 1fr 1fr;gap:clamp(20px,4vw,60px);align-items:start;transform-origin:50% 0;overflow:hidden}
+.scard::before{content:"";position:absolute;width:420px;height:420px;right:-120px;top:-160px;border-radius:50%;background:radial-gradient(circle,var(--glow,rgba(139,108,255,.35)),transparent 65%);pointer-events:none}
+.scard::after{content:"";position:absolute;inset:0;background:#050507;opacity:var(--dim,0);pointer-events:none}
+.scard .no{font:800 clamp(54px,7vw,110px)/.9 var(--disp)}
+.scard h3{font-size:clamp(28px,3.2vw,50px);margin-bottom:14px}
+.scard p{color:var(--muted);max-width:40ch}
+.scard ul{list-style:none;display:grid;gap:10px;font-size:15px}
+.scard li{padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.scard li::before{content:"→ ";color:var(--m)}
+@media(max-width:900px){.scard{grid-template-columns:1fr;position:relative;top:auto;min-height:0}}
+/* horizontal */
+.hz{overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-bottom:10px}
+.hz .panel{scroll-snap-align:start}
+.hz.pinned{overflow:hidden;scroll-snap-type:none}
+.hz-track{display:flex;gap:22px;padding-inline:var(--pad);width:max-content}
+.panel{width:min(520px,78vw);min-height:360px;flex:none;border-radius:24px;padding:30px;border:1px solid var(--line);background:rgba(255,255,255,.03);display:flex;flex-direction:column;justify-content:space-between;gap:30px}
+.panel .k{font:400 13px/1 var(--mono);color:var(--m)}
+.panel h3{font-size:clamp(28px,2.6vw,40px)}
+.panel p{color:var(--muted)}
+.panel .vis{height:120px;border-radius:16px;background:linear-gradient(120deg,rgba(139,108,255,.25),rgba(255,122,89,.15) 60%,rgba(62,230,193,.2));position:relative;overflow:hidden}
+.panel .vis::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 22px,rgba(255,255,255,.05) 22px 23px)}
+@media(max-width:900px){.hz{overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-bottom:10px}.panel{scroll-snap-align:start}}
+/* pricing */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:980px){.grid3{grid-template-columns:1fr}}
+.price{border-radius:24px;padding:30px;border:1px solid var(--line);background:rgba(255,255,255,.03);display:flex;flex-direction:column;gap:16px;position:relative}
+.price.hot{border-color:rgba(139,108,255,.6);background:linear-gradient(160deg,rgba(139,108,255,.16),rgba(255,255,255,.02))}
+.price h3{font-size:26px}
+.price .amt{font:700 clamp(36px,3.4vw,50px)/1 var(--disp)}
+.price .amt small{font:400 14px var(--sans);color:var(--muted)}
+.price ul{list-style:none;display:grid;gap:8px;color:#CFCCD6;font-size:15px;flex:1}
+.price li::before{content:"✓ ";color:var(--m)}
+/* faq */
+.faq{max-width:900px}
+details{border-top:1px solid var(--line);padding:22px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;font:600 clamp(18px,1.6vw,22px)/1.3 var(--sans)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--mono);color:var(--m);transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);margin-top:12px;max-width:65ch}
+/* final */
+.final{position:relative;text-align:center;padding-block:clamp(110px,20vh,220px);overflow:hidden;isolation:isolate}
+.final::before{content:"";position:absolute;inset:-20%;z-index:-1;background:conic-gradient(from var(--a,0deg) at 50% 55%,rgba(139,108,255,.35),rgba(255,122,89,.25),rgba(62,230,193,.25),rgba(139,108,255,.35));filter:blur(80px);opacity:.7;animation:spin 18s linear infinite}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes spin{to{--a:360deg}}
+.final h2{font-size:clamp(48px,8.5vw,140px);max-width:12ch;margin:18px auto 34px}
+footer{border-top:1px solid var(--line);padding:36px var(--pad) 100px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--muted)}
+footer a:hover{color:var(--ink)}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:55;width:56px;height:56px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.wa-float svg{width:28px;height:28px;fill:#fff}
+.cursor{position:fixed;left:0;top:0;width:34px;height:34px;margin:-17px 0 0 -17px;border:1px solid rgba(243,241,234,.6);border-radius:50%;pointer-events:none;z-index:90;display:none;transition:width .3s,height .3s,margin .3s,background .3s}
+.cursor.big{width:70px;height:70px;margin:-35px 0 0 -35px;background:rgba(62,230,193,.12);border-color:var(--m)}
+@media(hover:hover) and (pointer:fine){.has-cursor .cursor{display:block}}
+.cursor{opacity:0}.cursor.live{opacity:1}
+.gs [data-reveal]{opacity:0;transform:translateY(40px)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.gs [data-reveal]{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="cursor" aria-hidden="true"></div>
+<header class="nav" id="nav">
+  <a class="logo" href="#top"><i></i><span>{{BUSINESS_NAME}}</span></a>
+  <nav aria-label="Main"><ul><li><a href="#services">Services</a></li><li><a href="#flow">How it works</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#faq">FAQ</a></li></ul></nav>
+  <a class="btn btn-solid magnetic" href="{{BOOKING_URL}}">Book a call</a>
+</header>
+
+<main id="main">
+<section class="hero wrap" id="top">
+  <div class="fallback" aria-hidden="true"></div>
+  <canvas id="shader" aria-hidden="true"></canvas>
+  <p class="label"><b>●</b> {{BUSINESS_NAME}} · AI automation studio · {{CITY}}</p>
+  <h1 class="split">AI that answers, books &amp; <span class="grad">follows up.</span></h1>
+  <p class="lead" data-hero-fade>We build call agents, WhatsApp assistants and follow-up automations so no enquiry waits. Built for <span class="rot" id="rot">clinics</span></p>
+  <div class="ctas" data-hero-fade>
+    <a class="btn btn-solid magnetic" href="{{BOOKING_URL}}">Book a 20-min call →</a>
+    <a class="btn btn-line magnetic" href="#services">See what we automate</a>
+  </div>
+  <div class="flow" data-hero-fade aria-label="Example workflow">
+    <p class="label" style="margin-bottom:6px">Example workflow</p>
+    <div class="row on"><i></i>Missed call at 9:41 pm</div>
+    <div class="row"><i></i>WhatsApp reply sent automatically</div>
+    <div class="row"><i></i>Slot offered from your calendar</div>
+    <div class="row"><i></i>Booking added + team notified</div>
+  </div>
+</section>
+
+<div class="marquee" aria-label="Tools we build with"><div class="track"><span>WhatsApp Business API</span><span>n8n</span><span>Google Sheets</span><span>Voice AI</span><span>Google Calendar</span><span>CRM webhooks</span><span>Make</span><span>WhatsApp Business API</span><span>n8n</span><span>Google Sheets</span><span>Voice AI</span><span>Google Calendar</span><span>CRM webhooks</span><span>Make</span></div></div>
+
+<section class="pad wrap" id="services">
+  <div class="shead"><h2 class="split">Four systems. <span class="grad">Zero</span> missed leads.</h2><p>Pick one to start. Each is set up, tested on your real enquiries and handed over with a short video guide.</p></div>
+  <div class="stack">
+    <article class="scard" style="--glow:rgba(139,108,255,.4)"><span class="no grad">01</span><div><h3>AI call agent</h3><p>Answers calls in a natural voice, handles common questions and takes bookings when your team is busy.</p></div><ul><li>Hindi + English scripts</li><li>Call summaries to WhatsApp</li><li>Hands off to a human anytime</li></ul></article>
+    <article class="scard" style="--glow:rgba(255,122,89,.4)"><span class="no grad">02</span><div><h3>WhatsApp assistant</h3><p>Replies instantly with prices, timings and location, then books a slot or collects details.</p></div><ul><li>Menu of quick replies</li><li>Lead saved to a sheet</li><li>Works on your own number</li></ul></article>
+    <article class="scard" style="--glow:rgba(62,230,193,.4)"><span class="no grad">03</span><div><h3>Lead follow-up</h3><p>Every form, ad lead and missed call gets a reminder sequence until they reply or book.</p></div><ul><li>Day 0 / 1 / 3 nudges</li><li>Stops when they reply</li><li>Weekly lead report</li></ul></article>
+    <article class="scard" style="--glow:rgba(139,108,255,.4)"><span class="no grad">04</span><div><h3>Motion website</h3><p>A fast, cinematic site that turns visitors into WhatsApp chats, wired into the systems above.</p></div><ul><li>Loads fast on 4G phones</li><li>Google Maps + SEO basics</li><li>You own the domain</li></ul></article>
+  </div>
+</section>
+
+<section class="pad" id="flow" aria-labelledby="flow-h">
+  <div class="wrap shead"><h2 id="flow-h" class="split">How a lead <span class="grad">flows.</span></h2><p class="label"><span class="only-desk">Scroll</span><span class="only-mob">Swipe</span> →</p></div>
+  <div class="hz"><div class="hz-track">
+    <article class="panel"><span class="k">STEP 01</span><div class="vis"></div><div><h3>Enquiry arrives</h3><p>Call, WhatsApp, Instagram DM, website form or ad lead.</p></div></article>
+    <article class="panel"><span class="k">STEP 02</span><div class="vis"></div><div><h3>Instant reply</h3><p>The assistant answers in seconds with the right details.</p></div></article>
+    <article class="panel"><span class="k">STEP 03</span><div class="vis"></div><div><h3>Qualify</h3><p>Asks two or three questions you choose: service, date, budget.</p></div></article>
+    <article class="panel"><span class="k">STEP 04</span><div class="vis"></div><div><h3>Book</h3><p>Offers open slots and confirms. Your team gets a summary.</p></div></article>
+    <article class="panel"><span class="k">STEP 05</span><div class="vis"></div><div><h3>Follow up</h3><p>Reminders before the visit, review request after.</p></div></article>
+  </div></div>
+</section>
+
+<section class="pad wrap" id="pricing">
+  <!-- EDIT: use the studio's real prices. Delete a tier rather than inventing one. -->
+  <div class="shead"><h2 class="split">Simple <span class="grad">pricing.</span></h2><p>One-time setup. Running costs for calls and WhatsApp are billed at actuals.</p></div>
+  <div class="grid3">
+    <div class="price" data-reveal><h3>Starter</h3><div class="amt">₹{{PRICE_1}} <small>setup</small></div><ul><li>WhatsApp assistant</li><li>Lead sheet</li><li>7 days of tuning</li></ul><a class="btn btn-line" href="{{BOOKING_URL}}">Start here</a></div>
+    <div class="price hot" data-reveal><h3>Growth</h3><div class="amt">₹{{PRICE_2}} <small>setup</small></div><ul><li>Everything in Starter</li><li>AI call agent</li><li>Follow-up sequences</li></ul><a class="btn btn-solid" href="{{BOOKING_URL}}">Book a call</a></div>
+    <div class="price" data-reveal><h3>Custom</h3><div class="amt">Let's talk</div><ul><li>Multi-branch setups</li><li>CRM integrations</li><li>Monthly care plan</li></ul><a class="btn btn-line" href="mailto:{{EMAIL}}">Email us</a></div>
+  </div>
+</section>
+
+<section class="pad wrap" id="faq">
+  <div class="shead"><h2 class="split">Questions.</h2></div>
+  <div class="faq">
+    <details><summary>Will customers know they're talking to AI?</summary><p>We recommend saying so in the greeting. It builds trust, and the assistant hands over to a person whenever asked.</p></details>
+    <details><summary>Does it work in Hindi?</summary><p>Yes. Scripts can be in Hindi, English or a mix, and we test them with real sample calls before launch.</p></details>
+    <details><summary>How long does setup take?</summary><p>Most single-location setups go live in one to two weeks, including testing.</p></details>
+    <details><summary>Who owns the accounts?</summary><p>You do. Numbers, sheets and the domain are in your name; we only get access while we build and support.</p></details>
+  </div>
+</section>
+
+<section class="final wrap">
+  <p class="label"><b>●</b> Free 20-minute audit</p>
+  <h2 class="split">Let's automate the <span class="grad">boring part.</span></h2>
+  <div class="ctas" style="justify-content:center"><a class="btn btn-solid magnetic" href="{{BOOKING_URL}}">Book a call →</a><a class="btn btn-line magnetic" data-wa="Hi, I'd like to know about AI automation for my business." href="https://wa.me/{{WHATSAPP_E164}}">WhatsApp</a></div>
+</section>
+</main>
+<footer><span>© <span id="yr">2026</span> {{BUSINESS_NAME}} · {{CITY}}</span><span><a href="mailto:{{EMAIL}}">{{EMAIL}}</a> · <a href="{{INSTAGRAM_URL}}" rel="noopener" target="_blank">Instagram</a> · <a href="{{PRIVACY_URL}}">Privacy</a></span></footer>
+<a class="wa-float" data-wa="Hi, I'd like to know about AI automation for my business." href="https://wa.me/{{WHATSAPP_E164}}" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5.1 10 10 5.2 16 5.2S26.9 10 26.9 15.9 22 26.4 16 26.4zm6-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script>
+window.addEventListener('DOMContentLoaded', () => {
+  const WA = '{{WHATSAPP_E164}}';
+  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const FINE = matchMedia('(hover:hover) and (pointer:fine)').matches;
+  const MOBILE = innerWidth < 900;
+  const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  $('#yr').textContent = new Date().getFullYear();
+  $$('[data-wa]').forEach(a => a.href = `https://wa.me/${WA}?text=${encodeURIComponent(a.dataset.wa)}`);
+  const nav = $('#nav'); const ns = () => nav.classList.toggle('scrolled', scrollY > 40); addEventListener('scroll', ns, { passive: true }); ns();
+
+  /* ---------- WebGL shader gradient (no library) ---------- */
+  (function shader() {
+    const cv = $('#shader'); const gl = cv.getContext('webgl', { antialias: false, alpha: false, powerPreference: 'low-power' });
+    if (!gl) { cv.remove(); return; }                        // CSS gradient fallback stays visible
+    const vs = 'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+    const fs = `precision mediump float;uniform vec2 r;uniform float t;uniform vec2 m;
+    vec2 h(vec2 p){p=vec2(dot(p,vec2(127.1,311.7)),dot(p,vec2(269.5,183.3)));return -1.+2.*fract(sin(p)*43758.5453);}
+    float n(vec2 p){vec2 i=floor(p),f=fract(p),u=f*f*(3.-2.*f);return mix(mix(dot(h(i),f),dot(h(i+vec2(1,0)),f-vec2(1,0)),u.x),mix(dot(h(i+vec2(0,1)),f-vec2(0,1)),dot(h(i+vec2(1,1)),f-vec2(1,1)),u.x),u.y);}
+    float fbm(vec2 p){float v=0.,a=.5;for(int i=0;i<5;i++){v+=a*n(p);p*=2.02;a*=.5;}return v;}
+    void main(){vec2 p=(gl_FragCoord.xy-.5*r)/r.y;p+=(m-.5)*.12;float T=t*.05;
+      vec2 q=vec2(fbm(p*1.3+T),fbm(p*1.3+vec2(5.2,1.3)-T));
+      vec2 w=vec2(fbm(p*1.5+2.*q+vec2(1.7,9.2)+T*1.4),fbm(p*1.5+2.*q+vec2(8.3,2.8)-T));
+      float f=fbm(p*1.1+2.3*w);
+      vec3 bg=vec3(.027,.027,.04),c1=vec3(.545,.424,1.),c2=vec3(1.,.478,.349),c3=vec3(.243,.902,.757);
+      vec3 col=mix(bg,c1,smoothstep(-.1,.5,f)*.9);
+      col=mix(col,c2,smoothstep(.1,.75,length(q))*.8);
+      col=mix(col,c3,smoothstep(.4,1.1,w.x+w.y)*.6);
+      col*=.45+.55*smoothstep(1.6,.1,length(p-vec2(.5,.05)));
+      col+=(fract(sin(dot(gl_FragCoord.xy+t,vec2(12.9898,78.233)))*43758.5453)-.5)*.035;
+      gl_FragColor=vec4(col,1.);}`;
+    const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw gl.getShaderInfoLog(s); return s; };
+    let pr; try { pr = gl.createProgram(); gl.attachShader(pr, sh(gl.VERTEX_SHADER, vs)); gl.attachShader(pr, sh(gl.FRAGMENT_SHADER, fs)); gl.linkProgram(pr); gl.useProgram(pr); } catch (e) { cv.remove(); return; }
+    gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+    const loc = gl.getAttribLocation(pr, 'p'); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+    const uR = gl.getUniformLocation(pr, 'r'), uT = gl.getUniformLocation(pr, 't'), uM = gl.getUniformLocation(pr, 'm');
+    const scale = MOBILE ? .45 : .7;                          // render below native res: cheap and still smooth (it's a blur)
+    const size = () => { cv.width = Math.max(2, cv.clientWidth * scale | 0); cv.height = Math.max(2, cv.clientHeight * scale | 0); gl.viewport(0, 0, cv.width, cv.height); };
+    size(); addEventListener('resize', size);
+    let mx = .5, my = .5, tx = .5, ty = .5; if (FINE) addEventListener('mousemove', e => { tx = e.clientX / innerWidth; ty = 1 - e.clientY / innerHeight; });
+    let visible = true, raf = 0; const t0 = performance.now();
+    const draw = () => { mx += (tx - mx) * .05; my += (ty - my) * .05; gl.uniform2f(uR, cv.width, cv.height); gl.uniform1f(uT, (performance.now() - t0) / 1000 + 12); gl.uniform2f(uM, mx, my); gl.drawArrays(gl.TRIANGLES, 0, 3); };
+    const loop = () => { draw(); raf = visible && !document.hidden ? requestAnimationFrame(loop) : 0; };
+    if (RM) { draw(); return; }                               // one still frame for reduced motion
+    new IntersectionObserver(([e]) => { visible = e.isIntersecting; if (visible && !raf) loop(); }).observe(cv);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden && visible && !raf) loop(); });
+    loop();
+  })();
+
+  /* ---------- example workflow ticker ---------- */
+  const rows = $$('.flow .row'); let ri = 0;
+  if (!RM) setInterval(() => { ri = (ri + 1) % rows.length; rows.forEach((r, i) => r.classList.toggle('on', i <= ri)); }, 1400);
+  else rows.forEach(r => r.classList.add('on'));
+
+  /* ---------- rotating word with scramble ---------- */
+  const rot = $('#rot'), words = ['clinics', 'restaurants', 'real-estate teams', 'coaching institutes', 'salons'];
+  let wi = 0; const chars = 'abcdefghijklmnopqrstuvwxyz#%&';
+  const scramble = to => { let f = 0; const n = 14; const id = setInterval(() => { f++; rot.textContent = to.split('').map((c, i) => i < to.length * f / n ? c : (c === ' ' ? ' ' : chars[Math.random() * chars.length | 0])).join(''); if (f >= n) { clearInterval(id); rot.textContent = to; } }, 40); };
+  if (!RM) setInterval(() => { wi = (wi + 1) % words.length; scramble(words[wi]); }, 2600);
+
+  if (!(window.gsap && window.ScrollTrigger)) return;
+  gsap.registerPlugin(ScrollTrigger);
+  document.documentElement.classList.add('gs');
+  if (RM) return;
+
+  if (window.Lenis) { const lenis = new Lenis({ lerp: .1 }); lenis.on('scroll', ScrollTrigger.update); gsap.ticker.add(t => lenis.raf(t * 1000)); gsap.ticker.lagSmoothing(0);
+    $$('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const t = $(a.getAttribute('href')); if (t) { e.preventDefault(); lenis.scrollTo(t, { offset: -60 }); } })); }
+
+  function split(el) { const label = el.textContent.replace(/\s+/g, ' ').trim();
+    const walk = node => [...node.childNodes].forEach(n => { if (n.nodeType === 3) { const f = document.createDocumentFragment();
+      n.textContent.split(/(\s+)/).forEach(p => { if (!p) return; if (/^\s+$/.test(p)) { f.appendChild(document.createTextNode(' ')); return; }
+        const o = document.createElement('span'); o.className = 'sw'; o.setAttribute('aria-hidden', 'true'); const i = document.createElement('span'); i.textContent = p; o.appendChild(i); f.appendChild(o); });
+      n.replaceWith(f); } else if (n.nodeType === 1) walk(n); });
+    walk(el); el.setAttribute('aria-label', label); return $$('.sw>span', el); }
+
+  // gradient text must stay on the inner spans after splitting
+  $$('.grad').forEach(g => { g.classList.remove('grad'); g.dataset.grad = 1; });
+  const fixGrad = () => $$('[data-grad] .sw>span').forEach(s => s.classList.add('grad'));
+  const heroW = split($('.hero h1')); fixGrad();
+  gsap.timeline({ defaults: { ease: 'expo.out' } })
+    .from('.hero .label', { autoAlpha: 0, y: 16, duration: .8 }, .1)
+    .from(heroW, { yPercent: 120, rotate: 4, duration: 1.3, stagger: .06 }, .2)
+    .from('[data-hero-fade]', { autoAlpha: 0, y: 30, duration: 1, stagger: .12 }, .8);
+  gsap.to('#shader', { yPercent: 25, scale: 1.1, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+
+  $$('.split').forEach(h => { if (h.closest('.hero')) return; const w = split(h); fixGrad();
+    gsap.from(w, { yPercent: 120, duration: 1.1, ease: 'expo.out', stagger: .05, scrollTrigger: { trigger: h, start: 'top 85%', once: true } }); });
+  ScrollTrigger.batch('[data-reveal]', { start: 'top 88%', once: true, onEnter: b => gsap.to(b, { autoAlpha: 1, y: 0, duration: 1, ease: 'power3.out', stagger: .1 }) });
+
+  const mm = gsap.matchMedia();
+  mm.add('(min-width: 901px)', () => {
+    // stacking cards: each card shrinks and dims as the next one slides over it
+    const cards = $$('.scard');
+    cards.forEach((c, i) => { if (i === cards.length - 1) return;
+      gsap.to(c, { scale: .92, '--dim': .6, ease: 'none', scrollTrigger: { trigger: cards[i + 1], start: 'top bottom', end: 'top 20%', scrub: true } }); });
+    // horizontal scroll
+    const track = $('.hz-track'); $('.hz').classList.add('pinned');
+    const dist = () => track.scrollWidth - innerWidth;
+    gsap.to(track, { x: () => -dist(), ease: 'none', scrollTrigger: { trigger: '#flow', start: 'top top', end: () => '+=' + dist(), pin: true, scrub: .8, invalidateOnRefresh: true } });
+    return () => $('.hz').classList.remove('pinned');
+  });
+
+  if (FINE) {
+    $$('.magnetic').forEach(b => { const x = gsap.quickTo(b, 'x', { duration: .4 }), y = gsap.quickTo(b, 'y', { duration: .4 });
+      b.addEventListener('mousemove', e => { const r = b.getBoundingClientRect(); x((e.clientX - r.left - r.width / 2) * .35); y((e.clientY - r.top - r.height / 2) * .45); });
+      b.addEventListener('mouseleave', () => { x(0); y(0); }); });
+    document.body.classList.add('has-cursor');
+    const c = $('.cursor'), cx = gsap.quickTo(c, 'x', { duration: .25 }), cy = gsap.quickTo(c, 'y', { duration: .25 });
+    addEventListener('mousemove', e => { c.classList.add('live'); cx(e.clientX); cy(e.clientY); });
+    $$('a,button,summary').forEach(a => { a.addEventListener('mouseenter', () => c.classList.add('big')); a.addEventListener('mouseleave', () => c.classList.remove('big')); });
+  }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- TEMPLATE 05 · Overdrive · black + volt, giant kinetic type, pinned program scenes · gym / CrossFit / martial arts / coaching / sports academy / dance studio -->
+<title>{{BUSINESS_NAME}} · Gym &amp; Coaching in {{AREA}}, {{CITY}}</title>
+<meta name="description" content="{{BUSINESS_NAME}} in {{AREA}}, {{CITY}}: strength, conditioning and personal training. Book a trial on WhatsApp.">
+<link rel="canonical" href="{{SITE_URL}}">
+<meta name="theme-color" content="#0A0A0A">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{BUSINESS_NAME}} · {{AREA}}, {{CITY}}">
+<meta property="og:description" content="Strength is a skill. Book a trial on WhatsApp.">
+<meta property="og:image" content="https://images.pexels.com/photos/19722863/pexels-photo-19722863.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop">
+<meta property="og:url" content="{{SITE_URL}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0A0A'/%3E%3Cpath d='M14 40 30 14h8L28 32h22L30 52h-9l10-12z' fill='%23D4FF3F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.pexels.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HealthClub","name":"{{BUSINESS_NAME}}","telephone":"+{{PHONE_E164}}","url":"{{SITE_URL}}","address":{"@type":"PostalAddress","streetAddress":"{{ADDRESS}}","addressLocality":"{{CITY}}","addressCountry":"IN"},"openingHours":"{{HOURS_SCHEMA}}"}
+</script>
+<style>
+:root{--bg:#0A0A0A;--bg2:#141414;--ink:#F4F4F0;--muted:#9A9A92;--volt:#D4FF3F;--line:rgba(244,244,240,.12);
+--disp:"Anton",Impact,"Arial Narrow",sans-serif;--sans:"Inter",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;--pad:clamp(18px,4vw,60px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 clamp(15px,1.05vw,17px)/1.6 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--volt);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--volt);color:#000;padding:8px 12px;z-index:100}.skip:focus{left:8px}
+.wrap{padding-inline:var(--pad);max-width:1480px;margin:0 auto}
+.mini{font:700 12px/1.5 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--volt)}
+h1,h2,h3{font-family:var(--disp);font-weight:400;text-transform:uppercase;line-height:.9;letter-spacing:.005em}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;font:700 14px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;transition:background .25s,color .25s;will-change:transform}
+.btn-volt{background:var(--volt);color:#0A0A0A}.btn-volt:hover{background:#fff}
+.btn-line{border:2px solid var(--ink)}.btn-line:hover{background:var(--ink);color:#0A0A0A}
+.grain{position:fixed;inset:-50%;z-index:60;pointer-events:none;opacity:.08;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1s steps(5) infinite}
+@keyframes grain{0%,100%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-2%)}}
+.nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px var(--pad);transition:background .3s}
+.nav.scrolled{background:rgba(10,10,10,.85);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.logo{font:400 26px/1 var(--disp);text-transform:uppercase;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.logo b{color:var(--volt);font-weight:400}
+.nav ul{display:flex;gap:26px;list-style:none;font:700 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}.nav ul a:hover{color:var(--volt)}
+.nav .btn{min-height:42px;padding:0 16px;flex:none}
+@media(max-width:860px){.nav ul{display:none}}@media(max-width:600px){.logo{font-size:22px}}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding-block:110px 40px;overflow:hidden;isolation:isolate}
+.hero .bg{position:absolute;inset:0;z-index:-2}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:70% 30%;filter:grayscale(1) contrast(1.15) brightness(.6)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(10,10,10,.92) 0,rgba(10,10,10,.5) 50%,rgba(10,10,10,.2)),linear-gradient(0deg,var(--bg),transparent 40%)}
+.hero .mini{margin-bottom:14px}
+.big{font-size:clamp(72px,15vw,250px);line-height:.92;white-space:nowrap}
+.big span{display:block}
+.big .l2{padding-left:8vw}
+.big .l3{color:var(--volt)}
+.hero-row{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-top:28px}
+@media(min-width:701px){.hero-row{padding-right:70px}}
+.hero-row p{max-width:40ch;color:#CFCFC8}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.sticker{position:absolute;right:var(--pad);top:18vh;width:120px;height:120px;border-radius:50%;background:var(--volt);color:#0A0A0A;display:grid;place-items:center;text-align:center;padding:14px;font:400 22px/1 var(--disp);text-transform:uppercase;transform:rotate(12deg)}
+@media(max-width:700px){.sticker{width:92px;height:92px;font-size:17px;top:96px}.big .l2{padding-left:0}}
+/* band */
+.band-wrap{overflow:hidden;padding-block:50px}
+.band{background:var(--volt);color:#0A0A0A;transform:rotate(-2.5deg) scale(1.05);overflow:hidden;white-space:nowrap;padding-block:16px}
+.band .track{display:inline-flex;gap:34px;font:400 clamp(26px,3.2vw,46px)/1 var(--disp);text-transform:uppercase;animation:mq 22s linear infinite}
+.band .track span::after{content:"★";margin-left:34px}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* intro text */
+.intro{padding-block:clamp(70px,12vh,140px)}
+.intro p{font:400 clamp(34px,5vw,78px)/1 var(--disp);text-transform:uppercase;max-width:20ch}
+.intro .dim{color:#3A3A36}
+/* programs (pinned) */
+.programs{position:relative;overflow:hidden}
+.pstage{display:grid;grid-template-columns:.8fr 1.2fr 1fr;gap:clamp(20px,3vw,50px);align-items:center;min-height:100vh;padding-block:80px 40px}
+.pnum{font:400 clamp(120px,16vw,260px)/.8 var(--disp);-webkit-text-stroke:2px var(--volt);color:transparent;position:relative;height:.82em;overflow:hidden}
+.pnum span{position:absolute;left:0;top:0}
+.pnum span+span{opacity:0}
+.pimgs{position:relative;aspect-ratio:4/5;max-height:72vh;width:100%}
+.pimgs figure{position:absolute;inset:0;overflow:hidden}
+.pimgs img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.1)}
+.pimgs figure::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(212,255,63,.25),transparent 50%);mix-blend-mode:multiply}
+.ptexts{position:relative;min-height:300px}
+.pt{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.pt h3{font-size:clamp(44px,4.6vw,78px)}
+.pt p{color:var(--muted)}
+.pt ul{list-style:none;display:grid;gap:6px;font-weight:500}
+.pt li::before{content:"→ ";color:var(--volt)}
+.pbar{position:absolute;left:var(--pad);right:var(--pad);bottom:28px;height:3px;background:var(--line)}.pbar i{position:absolute;inset:0;background:var(--volt);transform-origin:left;transform:scaleX(0)}
+.static .pstage{display:block;min-height:0}
+.static .pnum,.static .pimgs,.static .ptexts,.static .pbar{display:none}
+.plist{display:none}.static .plist{display:grid;gap:40px;margin-top:30px}
+.plist article{display:grid;gap:12px}
+.plist img{width:100%;aspect-ratio:16/10;object-fit:cover;filter:grayscale(1) contrast(1.1)}
+.plist h3{font-size:52px}.plist p{color:var(--muted)}
+.phead{display:none}.static .phead{display:block}.phead h2{font-size:clamp(56px,9vw,120px)}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line)}
+.stat{padding:clamp(24px,3vw,44px) var(--pad);border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font:400 clamp(54px,6vw,100px)/1 var(--disp);color:var(--volt)}
+.stat span{font:700 12px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+@media(max-width:800px){.stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+section.pad{padding-block:clamp(80px,13vh,150px)}
+.shead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:clamp(30px,4vw,60px)}
+.shead h2{font-size:clamp(56px,8vw,140px)}.shead p{max-width:38ch;color:var(--muted)}
+/* coaches */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:900px){.grid3{grid-template-columns:1fr}}
+.coach{position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--bg2)}
+.coach img{width:100%;height:100%;object-fit:cover;filter:grayscale(1);transition:transform .8s,filter .5s}
+.coach:hover img{transform:scale(1.06);filter:grayscale(0)}
+.coach figcaption{position:absolute;left:0;right:0;bottom:0;padding:20px;background:linear-gradient(0deg,rgba(10,10,10,.95),transparent)}
+.coach h3{font-size:40px}.coach small{color:var(--volt);font:700 12px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase}
+@media(max-width:900px){.coach{aspect-ratio:4/3}}
+/* plans */
+.plan{border:2px solid var(--line);padding:30px;display:flex;flex-direction:column;gap:14px;transition:border-color .3s,transform .3s}
+.plan:hover{border-color:var(--volt);transform:translateY(-6px)}
+.plan.hot{background:var(--volt);color:#0A0A0A;border-color:var(--volt)}.plan.hot .muted{color:#2a2a2a}
+.plan h3{font-size:44px}.plan .price{font:400 60px/1 var(--disp)}
+.plan ul{list-style:none;display:grid;gap:6px;flex:1}.plan li::before{content:"+ ";font-weight:700}
+.muted{color:var(--muted)}
+/* trial */
+.trial{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(30px,5vw,80px);align-items:start}
+@media(max-width:900px){.trial{grid-template-columns:1fr}}
+.trial h2{font-size:clamp(64px,10vw,170px)}
+form{display:grid;gap:14px}
+label{display:grid;gap:6px;font:700 12px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+input,select{font:500 17px/1.3 var(--sans);color:var(--ink);background:var(--bg2);border:2px solid var(--line);padding:14px;border-radius:0;width:100%}
+input:focus,select:focus{outline:none;border-color:var(--volt)}
+.info{display:grid;gap:14px;margin-top:28px;color:var(--muted)}.info b{color:var(--ink);display:block;font-weight:700}
+.map{margin-top:24px;border:2px solid var(--line);height:300px}.map iframe{width:100%;height:100%;border:0;filter:grayscale(1) invert(.92) contrast(.9)}
+footer{border-top:1px solid var(--line);padding:30px var(--pad) 110px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:55;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+.sw{display:inline-block;overflow:hidden;vertical-align:top}.sw>span{display:inline-block}
+.gs [data-reveal]{opacity:0;transform:translateY(50px)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.gs [data-reveal]{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="nav" id="nav">
+  <a class="logo" href="#top">{{BUSINESS_NAME}}<b>.</b></a>
+  <nav aria-label="Main"><ul><li><a href="#programs">Programs</a></li><li><a href="#coaches">Coaches</a></li><li><a href="#plans">Plans</a></li><li><a href="#trial">Trial</a></li></ul></nav>
+  <a class="btn btn-volt magnetic" href="#trial">Book trial</a>
+</header>
+
+<main id="main">
+<section class="hero wrap" id="top">
+  <div class="bg" aria-hidden="true"><img src="https://images.pexels.com/photos/19722863/pexels-photo-19722863.jpeg?auto=compress&cs=tinysrgb&w=1600" srcset="https://images.pexels.com/photos/19722863/pexels-photo-19722863.jpeg?auto=compress&cs=tinysrgb&w=800 800w, https://images.pexels.com/photos/19722863/pexels-photo-19722863.jpeg?auto=compress&cs=tinysrgb&w=1600 1600w" sizes="100vw" alt="" fetchpriority="high" width="1600" height="1067"></div>
+  <div class="sticker" aria-hidden="true">{{TRIAL_OFFER_SHORT}}</div>
+  <p class="mini">{{BUSINESS_NAME}} · {{AREA}}, {{CITY}}</p>
+  <h1 class="big" aria-label="Stronger every week."><span class="l1">Stronger</span><span class="l2">every</span><span class="l3">week.</span></h1>
+  <div class="hero-row" data-hero-fade>
+    <p>Coached strength and conditioning for beginners and lifters. Small groups, real programming, no shortcuts.</p>
+    <div class="ctas"><a class="btn btn-volt magnetic" href="#trial">Book a trial</a><a class="btn btn-line magnetic" href="tel:+{{PHONE_E164}}">Call {{PHONE}}</a></div>
+  </div>
+</section>
+
+<div class="band-wrap" aria-hidden="true"><div class="band"><div class="track"><span>{{TRIAL_OFFER}}</span><span>{{AREA}}</span><span>{{HOURS_SHORT}}</span><span>Coached sessions</span><span>{{TRIAL_OFFER}}</span><span>{{AREA}}</span><span>{{HOURS_SHORT}}</span><span>Coached sessions</span></div></div></div>
+
+<section class="intro wrap" aria-label="Philosophy">
+  <p class="kin">Strength is a <span class="dim">skill.</span> We teach it <span class="dim">one rep</span> at a time.</p>
+</section>
+
+<!-- EDIT: the gym's real programs (3). Replace photos with the gym's own when possible. -->
+<section class="programs" id="programs" aria-label="Programs">
+  <div class="wrap pstage">
+    <div class="phead"><span class="mini">Programs</span><h2>Pick your <span style="color:var(--volt)">lane.</span></h2></div>
+    <div class="pnum" aria-hidden="true"><span>01</span><span>02</span><span>03</span></div>
+    <div class="pimgs" aria-hidden="true">
+      <figure><img loading="lazy" src="https://images.pexels.com/photos/2468356/pexels-photo-2468356.jpeg?auto=compress&cs=tinysrgb&w=900" alt=""></figure>
+      <figure><img loading="lazy" src="https://images.pexels.com/photos/4720813/pexels-photo-4720813.jpeg?auto=compress&cs=tinysrgb&w=900" alt=""></figure>
+      <figure><img loading="lazy" src="https://images.pexels.com/photos/931321/pexels-photo-931321.jpeg?auto=compress&cs=tinysrgb&w=900" alt=""></figure>
+    </div>
+    <div class="ptexts" aria-hidden="true">
+      <div class="pt"><span class="mini">Program 01</span><h3>Strength</h3><p>Squat, press, deadlift and pull, coached from first rep to your first plate milestone.</p><ul><li>3 sessions a week</li><li>Technique checks</li><li>Progress log</li></ul></div>
+      <div class="pt"><span class="mini">Program 02</span><h3>Conditioning</h3><p>Fast, structured group sessions that build an engine without wrecking your joints.</p><ul><li>45-minute classes</li><li>Scaled for every level</li><li>Morning + evening</li></ul></div>
+      <div class="pt"><span class="mini">Program 03</span><h3>1-on-1 coaching</h3><p>A coach, a plan and check-ins built around your schedule, injuries and goals.</p><ul><li>Assessment first</li><li>Nutrition basics</li><li>Monthly review</li></ul></div>
+    </div>
+    <div class="plist">
+      <article><img loading="lazy" src="https://images.pexels.com/photos/2468356/pexels-photo-2468356.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Lifter holding a barbell"><span class="mini">01</span><h3>Strength</h3><p>Squat, press, deadlift and pull, coached from first rep to your first plate milestone.</p></article>
+      <article><img loading="lazy" src="https://images.pexels.com/photos/4720813/pexels-photo-4720813.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Athlete lifting in the gym"><span class="mini">02</span><h3>Conditioning</h3><p>Fast, structured group sessions that build an engine without wrecking your joints.</p></article>
+      <article><img loading="lazy" src="https://images.pexels.com/photos/931321/pexels-photo-931321.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Person carrying a barbell"><span class="mini">03</span><h3>1-on-1 coaching</h3><p>A coach, a plan and check-ins built around your schedule, injuries and goals.</p></article>
+    </div>
+  </div>
+  <div class="pbar" aria-hidden="true"><i></i></div>
+</section>
+
+<div class="stats">
+  <div class="stat" data-reveal><b data-count="{{YEARS}}">{{YEARS}}</b><span>Years in {{AREA}}</span></div>
+  <div class="stat" data-reveal><b data-count="{{COACHES_COUNT}}">{{COACHES_COUNT}}</b><span>Certified coaches</span></div>
+  <div class="stat" data-reveal><b data-count="{{SQFT}}">{{SQFT}}</b><span>Sq ft of floor</span></div>
+  <div class="stat" data-reveal><b>{{GOOGLE_RATING}}★</b><span>{{REVIEW_COUNT}} Google reviews</span></div>
+</div>
+
+<section class="pad wrap" id="coaches">
+  <!-- EDIT: real coach names, certifications and their own photos. Never use stock faces as staff. -->
+  <div class="shead"><h2 class="split">Your <span style="color:var(--volt)">coaches.</span></h2><p>Certified, experienced and on the floor every session.</p></div>
+  <div class="grid3">
+    <figure class="coach" data-reveal><img loading="lazy" src="https://images.pexels.com/photos/39259261/pexels-photo-39259261.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Gym floor"><figcaption><h3>{{COACH_1_NAME}}</h3><small>{{COACH_1_ROLE}}</small></figcaption></figure>
+    <figure class="coach" data-reveal><img loading="lazy" src="https://images.pexels.com/photos/13863730/pexels-photo-13863730.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Weight plates on a rack"><figcaption><h3>{{COACH_2_NAME}}</h3><small>{{COACH_2_ROLE}}</small></figcaption></figure>
+    <figure class="coach" data-reveal><img loading="lazy" src="https://images.pexels.com/photos/29392546/pexels-photo-29392546.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Training area with machines"><figcaption><h3>{{COACH_3_NAME}}</h3><small>{{COACH_3_ROLE}}</small></figcaption></figure>
+  </div>
+</section>
+
+<section class="pad wrap" id="plans">
+  <!-- EDIT: the gym's real fees. Remove a plan rather than guessing. -->
+  <div class="shead"><h2 class="split">Plans.</h2><p>No hidden joining fees. Pause your membership when you travel.</p></div>
+  <div class="grid3">
+    <div class="plan" data-reveal><span class="mini">Monthly</span><div class="price">₹{{PLAN_1_PRICE}}</div><h3>Flex</h3><ul class="muted"><li>All group classes</li><li>Open gym hours</li></ul><a class="btn btn-line" href="#trial">Start with a trial</a></div>
+    <div class="plan hot" data-reveal><span class="mini" style="color:#0A0A0A">Quarterly</span><div class="price">₹{{PLAN_2_PRICE}}</div><h3>Commit</h3><ul class="muted"><li>Everything in Flex</li><li>Monthly assessment</li><li>Program on the app</li></ul><a class="btn" style="background:#0A0A0A;color:var(--volt)" href="#trial">Book a trial</a></div>
+    <div class="plan" data-reveal><span class="mini">Monthly</span><div class="price">₹{{PLAN_3_PRICE}}</div><h3>1-on-1</h3><ul class="muted"><li>12 coached sessions</li><li>Custom plan</li><li>Nutrition basics</li></ul><a class="btn btn-line" href="#trial">Talk to a coach</a></div>
+  </div>
+</section>
+
+<section class="pad wrap trial" id="trial">
+  <div>
+    <span class="mini">{{TRIAL_OFFER}}</span>
+    <h2 class="split">Book a <span style="color:var(--volt)">trial.</span></h2>
+    <div class="info"><span><b>Address</b>{{ADDRESS}}</span><span><b>Hours</b>{{HOURS}}</span><span><b>Phone</b><a href="tel:+{{PHONE_E164}}">{{PHONE}}</a></span></div>
+    <div class="map"><iframe title="Map to {{BUSINESS_NAME}}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q={{MAP_QUERY}}&amp;output=embed"></iframe></div>
+  </div>
+  <form id="trialForm" data-reveal>
+    <label>Name<input name="name" required autocomplete="name"></label>
+    <label>Goal<select name="goal"><option>Get stronger</option><option>Lose fat</option><option>Get fit for a sport</option><option>Rehab / move better</option></select></label>
+    <label>Preferred time<select name="time"><option>Early morning</option><option>Morning</option><option>Evening</option><option>Late evening</option></select></label>
+    <button class="btn btn-volt" type="submit" style="border:0;cursor:pointer">Send on WhatsApp →</button>
+    <p class="muted" style="font-size:13px">Opens WhatsApp with your details. Nothing is stored on this site. Please check with a doctor before starting if you have a medical condition.</p>
+  </form>
+</section>
+</main>
+<footer><span>© <span id="yr">2026</span> {{BUSINESS_NAME}} · {{CITY}}</span><span><a href="{{INSTAGRAM_URL}}" target="_blank" rel="noopener">Instagram</a> · Website by {{CREDIT}}</span></footer>
+<a class="wa-float" data-wa="Hi, I'd like to book a trial session." href="https://wa.me/{{WHATSAPP_E164}}" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5.1 10 10 5.2 16 5.2S26.9 10 26.9 15.9 22 26.4 16 26.4zm6-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script>
+window.addEventListener('DOMContentLoaded', () => {
+  const WA = '{{WHATSAPP_E164}}';
+  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const FINE = matchMedia('(hover:hover) and (pointer:fine)').matches;
+  const MOBILE = innerWidth < 900;
+  const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  $('#yr').textContent = new Date().getFullYear();
+  $$('[data-wa]').forEach(a => a.href = `https://wa.me/${WA}?text=${encodeURIComponent(a.dataset.wa)}`);
+  const nav = $('#nav'); const ns = () => nav.classList.toggle('scrolled', scrollY > 40); addEventListener('scroll', ns, { passive: true }); ns();
+  $('#trialForm').addEventListener('submit', e => { e.preventDefault(); const f = new FormData(e.target);
+    window.open(`https://wa.me/${WA}?text=${encodeURIComponent(`Hi! I'd like to book a trial.\nName: ${f.get('name')}\nGoal: ${f.get('goal')}\nPreferred time: ${f.get('time')}`)}`, '_blank', 'noopener'); });
+  const G = !!(window.gsap && window.ScrollTrigger);
+  const programs = $('.programs');
+  if (!G || RM || MOBILE) programs.classList.add('static');
+  if (!G) return;
+  gsap.registerPlugin(ScrollTrigger);
+  document.documentElement.classList.add('gs');
+  if (RM) return;
+
+  if (window.Lenis) { const lenis = new Lenis({ lerp: .12 }); lenis.on('scroll', ScrollTrigger.update); gsap.ticker.add(t => lenis.raf(t * 1000)); gsap.ticker.lagSmoothing(0);
+    $$('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const t = $(a.getAttribute('href')); if (t) { e.preventDefault(); lenis.scrollTo(t, { offset: -60 }); } })); }
+
+  function split(el) { const label = el.textContent.replace(/\s+/g, ' ').trim();
+    const walk = node => [...node.childNodes].forEach(n => { if (n.nodeType === 3) { const f = document.createDocumentFragment();
+      n.textContent.split(/(\s+)/).forEach(p => { if (!p) return; if (/^\s+$/.test(p)) { f.appendChild(document.createTextNode(' ')); return; }
+        const o = document.createElement('span'); o.className = 'sw'; o.setAttribute('aria-hidden', 'true'); const i = document.createElement('span'); i.textContent = p; o.appendChild(i); f.appendChild(o); });
+      n.replaceWith(f); } else if (n.nodeType === 1) walk(n); });
+    walk(el); el.setAttribute('aria-label', label); return $$('.sw>span', el); }
+
+  // hero: lines slam in, then drift apart as you scroll (kinetic type)
+  gsap.timeline({ defaults: { ease: 'power4.out' } })
+    .from('.hero .bg img', { scale: 1.3, duration: 1.8 }, 0)
+    .from('.big span', { xPercent: i => i % 2 ? 40 : -40, autoAlpha: 0, duration: 1.1, stagger: .1 }, .1)
+    .from('.sticker', { scale: 0, rotate: -120, duration: 1, ease: 'back.out(2)' }, .6)
+    .from('[data-hero-fade], .hero .mini', { y: 30, autoAlpha: 0, duration: .9 }, .7);
+  const st = { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true };
+  gsap.to('.big .l1', { xPercent: -18, ease: 'none', scrollTrigger: st });
+  gsap.to('.big .l2', { xPercent: 14, ease: 'none', scrollTrigger: st });
+  gsap.to('.big .l3', { xPercent: -8, ease: 'none', scrollTrigger: st });
+  gsap.to('.sticker', { rotate: 200, ease: 'none', scrollTrigger: st });
+
+  // intro words flip from dim to bright while scrolling
+  const words = split($('.kin'));
+  gsap.fromTo(words, { color: '#3A3A36' }, { color: '#F4F4F0', stagger: .1, ease: 'none', scrollTrigger: { trigger: '.intro', start: 'top 75%', end: 'bottom 50%', scrub: true } });
+
+  $$('.split').forEach(h => { const w = split(h); gsap.from(w, { yPercent: 110, duration: .9, ease: 'power4.out', stagger: .05, scrollTrigger: { trigger: h, start: 'top 88%', once: true } }); });
+  ScrollTrigger.batch('[data-reveal]', { start: 'top 90%', once: true, onEnter: b => gsap.to(b, { autoAlpha: 1, y: 0, duration: .8, ease: 'power3.out', stagger: .08 }) });
+
+  // counters
+  $$('[data-count]').forEach(el => { const end = parseFloat(el.dataset.count); if (isNaN(end)) return; const o = { v: 0 };
+    gsap.to(o, { v: end, duration: 1.8, ease: 'power2.out', scrollTrigger: { trigger: el, start: 'top 92%', once: true }, onUpdate: () => el.textContent = Math.round(o.v).toLocaleString('en-IN') }); });
+
+  // pinned program scenes (desktop)
+  if (!programs.classList.contains('static')) {
+    const nums = $$('.pnum span'), figs = $$('.pimgs figure'), txt = $$('.pt'), n = figs.length;
+    gsap.set(nums, { yPercent: i => i ? 125 : 0, opacity: 1 });
+    gsap.set(figs, { clipPath: (i) => i ? 'inset(0 0 0 100%)' : 'inset(0 0 0 0%)' });
+    gsap.set(txt, { autoAlpha: i => i ? 0 : 1, x: i => i ? 40 : 0 });
+    const tl = gsap.timeline({ scrollTrigger: { trigger: programs, start: 'top top', end: '+=' + n * 80 + '%', pin: true, scrub: .6 } });
+    tl.to('.pbar i', { scaleX: 1, ease: 'none', duration: n }, 0);
+    tl.to('.pimgs img', { scale: 1.12, ease: 'none', duration: n }, 0);
+    for (let i = 1; i < n; i++) { const at = i - .5;
+      tl.to(nums[i - 1], { yPercent: -125, duration: .4 }, at).to(nums[i], { yPercent: 0, duration: .4 }, at)
+        .to(figs[i], { clipPath: 'inset(0 0 0 0%)', duration: .5, ease: 'power2.inOut' }, at)
+        .to(txt[i - 1], { autoAlpha: 0, x: -40, duration: .3 }, at).to(txt[i], { autoAlpha: 1, x: 0, duration: .3 }, at + .2); }
+  }
+
+  if (FINE) $$('.magnetic').forEach(b => { const x = gsap.quickTo(b, 'x', { duration: .3 }), y = gsap.quickTo(b, 'y', { duration: .3 });
+    b.addEventListener('mousemove', e => { const r = b.getBoundingClientRect(); x((e.clientX - r.left - r.width / 2) * .3); y((e.clientY - r.top - r.height / 2) * .4); });
+    b.addEventListener('mouseleave', () => { x(0); y(0); }); });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- TEMPLATE 06 · Lumen · scroll zoom-through hero + canvas image-sequence walkthrough · real estate project / builder / interior designer / architect / homestay / hotel -->
+<title>{{PROJECT_NAME}} · {{CONFIG}} homes in {{LOCALITY}}, {{CITY}}</title>
+<meta name="description" content="{{PROJECT_NAME}} by {{BUSINESS_NAME}}: {{CONFIG}} homes in {{LOCALITY}}, {{CITY}}. RERA {{RERA_NO}}. Book a site visit on WhatsApp.">
+<link rel="canonical" href="{{SITE_URL}}">
+<meta name="theme-color" content="#161513">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{PROJECT_NAME}} · {{LOCALITY}}, {{CITY}}">
+<meta property="og:description" content="{{CONFIG}} homes. Book a site visit.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1757356657991-c3fd6e2e812e?w=1200&h=630&q=70&auto=format&fit=crop">
+<meta property="og:url" content="{{SITE_URL}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23161513'/%3E%3Cpath d='M14 50V28L32 14l18 14v22H38V36H26v14z' fill='none' stroke='%23C6A06B' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1757356657991-c3fd6e2e812e?w=1800&q=65&auto=format&fit=crop" imagesrcset="https://images.unsplash.com/photo-1757356657991-c3fd6e2e812e?w=900&q=60&auto=format&fit=crop 900w, https://images.unsplash.com/photo-1757356657991-c3fd6e2e812e?w=1800&q=65&auto=format&fit=crop 1800w" imagesizes="100vw">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"RealEstateAgent","name":"{{BUSINESS_NAME}}","telephone":"+{{PHONE_E164}}","url":"{{SITE_URL}}","address":{"@type":"PostalAddress","streetAddress":"{{ADDRESS}}","addressLocality":"{{CITY}}","addressCountry":"IN"}}
+</script>
+<style>
+:root{--bg:#EDEAE4;--dark:#161513;--ink:#161513;--paper:#F6F3EE;--muted:#6E6A63;--bronze:#9C7A4E;--gold:#C6A06B;--line:rgba(22,21,19,.14);--dline:rgba(246,243,238,.14);
+--serif:"Bodoni Moda",Didot,Georgia,serif;--sans:"Jost",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:300 clamp(15px,1.05vw,17px)/1.65 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--bronze);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--dark);color:var(--paper);padding:8px 12px;z-index:100}.skip:focus{left:8px}
+.wrap{padding-inline:var(--pad);max-width:1440px;margin:0 auto}
+.eyebrow{font:500 11px/1.5 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--bronze)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1;letter-spacing:-.02em}
+em{font-style:italic}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 26px;font:500 13px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;transition:background .3s,color .3s,border-color .3s}
+.btn-dark{background:var(--dark);color:var(--paper)}.btn-dark:hover{background:var(--bronze)}
+.btn-light{background:var(--paper);color:var(--dark)}.btn-light:hover{background:var(--gold)}
+.btn-line{border:1px solid currentColor}.btn-line:hover{background:var(--paper);color:var(--dark)}
+.nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px var(--pad);color:var(--paper);mix-blend-mode:difference}
+.logo{font:400 22px/1 var(--serif);letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.nav ul{display:flex;gap:30px;list-style:none;font:400 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase}
+.nav .cta{font:500 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;border-bottom:1px solid;padding-bottom:4px;flex:none}
+@media(max-width:860px){.nav ul{display:none}}
+/* zoom hero */
+.zoom{position:relative;height:100svh;overflow:hidden;background:var(--bg)}
+.zoom .title{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:96px var(--pad) 34px;z-index:1;pointer-events:none}
+.zoom h1{font-size:clamp(54px,11vw,190px);text-align:center;line-height:.9;color:var(--ink)}
+.zoom h1 em{color:var(--bronze)}
+.zoom .meta{display:flex;gap:clamp(14px,4vw,60px);flex-wrap:wrap;justify-content:center;font:400 12px/1.4 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+/* clip-path driven by CSS variables: GSAP tweens the numbers, so the browser never re-writes the shape */
+.frame{position:absolute;inset:0;z-index:2;--t:31%;--r:36%;--b:12%;--l:36%;--rad:999px;clip-path:inset(var(--t) var(--r) var(--b) var(--l) round var(--rad) var(--rad) 0 0)}
+.frame img{width:100%;height:100%;object-fit:cover;transform:scale(1.25);will-change:transform}
+.frame::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(22,21,19,.75),rgba(22,21,19,.05) 55%);opacity:var(--shade,0)}
+.over{position:absolute;left:0;right:0;bottom:0;z-index:3;padding:0 var(--pad) clamp(40px,8vh,90px);color:var(--paper);opacity:0}
+.over h2{font-size:clamp(44px,6.4vw,110px);max-width:12ch;margin:14px 0 26px}
+.over .ctas{display:flex;gap:12px;flex-wrap:wrap}
+@media(max-width:700px){.frame{--t:34%;--r:14%;--b:14%;--l:14%}.zoom .title{padding-top:90px}}
+.final-state .frame{--t:0%;--r:0%;--b:0%;--l:0%;--rad:0px}.final-state .frame img{transform:none}.final-state .frame{--shade:1}.final-state .over{opacity:1}.final-state .zoom .title{opacity:0}
+/* specs */
+section.pad{padding-block:clamp(80px,13vh,150px)}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,100px);align-items:end}
+@media(max-width:900px){.intro{grid-template-columns:1fr}}
+.intro h2{font-size:clamp(40px,5vw,80px)}
+.intro p{color:var(--muted);max-width:46ch}
+.specs{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink);margin-top:clamp(40px,6vw,80px)}
+.spec{padding:26px 20px 26px 0;border-right:1px solid var(--line)}
+.spec:last-child{border-right:0}
+.spec dt{font:500 11px/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+.spec dd{font:400 clamp(26px,2.6vw,40px)/1.1 var(--serif)}
+@media(max-width:800px){.specs{grid-template-columns:1fr 1fr}.spec{padding-left:0}.spec:nth-child(2){border-right:0}.spec:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+/* sequence */
+.seq{position:relative;height:100svh;background:var(--dark);color:var(--paper);overflow:hidden}
+.seq canvas{position:absolute;inset:0;width:100%;height:100%}
+.seq .cap{position:absolute;left:var(--pad);bottom:clamp(30px,7vh,70px);z-index:2}
+.seq .cap h2{font-size:clamp(40px,5.4vw,90px)}
+.seq .room{font:400 12px/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;display:block}
+.seq::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(22,21,19,.8),transparent 45%);pointer-events:none}
+.seq .count{position:absolute;right:var(--pad);bottom:clamp(30px,7vh,70px);z-index:2;font:400 clamp(30px,3vw,48px)/1 var(--serif)}
+.rooms-swipe{display:none}
+.static .seq{height:auto;padding-block:clamp(70px,10vh,120px)}
+.static .seq canvas,.static .seq .count,.static .seq .cap{display:none}
+.static .seq::after{display:none}
+.static .rooms-swipe{display:block}
+.rooms-swipe h2{font-size:clamp(40px,8vw,70px);padding-inline:var(--pad);margin-bottom:24px}
+.rooms-swipe .row{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--pad) 10px;-webkit-overflow-scrolling:touch}
+.rooms-swipe figure{flex:0 0 82%;scroll-snap-align:start}
+.rooms-swipe img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.rooms-swipe figcaption{font:400 12px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--gold);padding-top:12px}
+@media(min-width:900px){.rooms-swipe figure{flex-basis:30%}}
+/* amenities */
+.amen{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.am{background:var(--bg);padding:28px 22px;display:grid;gap:14px;transition:background .4s,color .4s}
+.am:hover{background:var(--dark);color:var(--paper)}
+.am svg{width:34px;height:34px;stroke:var(--bronze);fill:none;stroke-width:1.4}
+.am span{font:400 20px/1.2 var(--serif)}
+@media(max-width:800px){.amen{grid-template-columns:1fr 1fr}}
+.shead{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(30px,4vw,60px)}
+.shead h2{font-size:clamp(40px,5.4vw,90px);max-width:13ch}.shead p{color:var(--muted);max-width:40ch}
+/* duo parallax */
+.duo{display:grid;grid-template-columns:1.4fr 1fr;gap:16px;align-items:end}
+.duo figure{overflow:hidden}
+.duo figure:first-child{aspect-ratio:4/3}.duo figure:last-child{aspect-ratio:3/4}
+.duo img{width:100%;height:120%;object-fit:cover}
+@media(max-width:800px){.duo{grid-template-columns:1fr}}
+.gs .reveal-img{clip-path:inset(0 100% 0 0)}
+/* location */
+.loc{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(30px,5vw,80px)}
+@media(max-width:900px){.loc{grid-template-columns:1fr}}
+.near{list-style:none}
+.near li{display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);font-size:17px}
+.near b{font:400 22px/1 var(--serif);white-space:nowrap}
+.map{min-height:420px;border:1px solid var(--line)}.map iframe{width:100%;height:100%;min-height:420px;border:0;filter:grayscale(1) contrast(.95)}
+/* enquiry */
+.enq{background:var(--dark);color:var(--paper)}
+.enq .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,100px)}
+@media(max-width:900px){.enq .grid{grid-template-columns:1fr}}
+.enq h2{font-size:clamp(46px,6vw,100px);margin:16px 0 20px}
+.enq p{color:#B9B3A9}
+form{display:grid;gap:16px}
+label{display:grid;gap:8px;font:500 11px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:#B9B3A9}
+input,select{font:300 18px/1.4 var(--sans);color:var(--paper);background:transparent;border:0;border-bottom:1px solid var(--dline);padding:12px 0;border-radius:0;width:100%}
+select option{color:#000}
+input:focus,select:focus{outline:none;border-color:var(--gold)}
+footer{background:var(--dark);color:#9C968C;padding:30px var(--pad) 110px;border-top:1px solid var(--dline);display:grid;gap:14px;font-size:12px;line-height:1.6}
+footer .row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:55;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+.sw{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .1em;margin:0 -.04em -.1em}.sw>span{display:inline-block}
+.gs [data-reveal]{opacity:0;transform:translateY(36px)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.gs [data-reveal]{opacity:1;transform:none}.gs .reveal-img{clip-path:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="logo" href="#top">{{BUSINESS_NAME}}</a>
+  <nav aria-label="Main"><ul><li><a href="#overview">Overview</a></li><li><a href="#walk">Walkthrough</a></li><li><a href="#amenities">Amenities</a></li><li><a href="#location">Location</a></li></ul></nav>
+  <a class="cta" href="#enquire">Site visit</a>
+</header>
+
+<main id="main">
+<section class="zoom" id="top">
+  <div class="title">
+    <h1 class="split">{{PROJECT_NAME_LINE_1}} <em>{{PROJECT_NAME_LINE_2}}</em></h1>
+    <div class="meta"><span>{{CONFIG}}</span><span>{{LOCALITY}}, {{CITY}}</span><span>RERA {{RERA_NO}}</span></div>
+  </div>
+  <div class="frame"><img src="https://images.unsplash.com/photo-1757356657991-c3fd6e2e812e?w=1800&q=65&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1757356657991-c3fd6e2e812e?w=900&q=60&auto=format&fit=crop 900w, https://images.unsplash.com/photo-1757356657991-c3fd6e2e812e?w=1800&q=65&auto=format&fit=crop 1800w" sizes="100vw" alt="{{PROJECT_NAME}} exterior at dusk (representative image)" fetchpriority="high" width="1800" height="1200"></div>
+  <div class="over">
+    <span class="eyebrow" style="color:var(--gold)">{{BUSINESS_NAME}} presents</span>
+    <h2>Homes that hold the <em>light.</em></h2>
+    <div class="ctas"><a class="btn btn-light" href="#enquire">Book a site visit</a><a class="btn btn-line" href="{{BROCHURE_URL}}" target="_blank" rel="noopener">Download brochure</a></div>
+  </div>
+</section>
+
+<section class="pad wrap" id="overview">
+  <div class="intro">
+    <h2 class="split">Quiet rooms, wide windows, <em>{{LOCALITY}}</em> at your door.</h2>
+    <p data-reveal>{{PROJECT_SUMMARY}}</p>
+  </div>
+  <!-- EDIT: every value below must come from the builder's RERA-registered project details. -->
+  <dl class="specs">
+    <div class="spec" data-reveal><dt>Configuration</dt><dd>{{CONFIG}}</dd></div>
+    <div class="spec" data-reveal><dt>Carpet area</dt><dd>{{CARPET_AREA}}</dd></div>
+    <div class="spec" data-reveal><dt>Possession</dt><dd>{{POSSESSION}}</dd></div>
+    <div class="spec" data-reveal><dt>Starting at</dt><dd>{{PRICE_FROM}}</dd></div>
+  </dl>
+</section>
+
+<section class="seq" id="walk" aria-label="Walkthrough of the home">
+  <canvas id="seq" aria-hidden="true"></canvas>
+  <div class="cap"><span class="room" id="roomName">Living room</span><h2>Walk <em>through.</em></h2></div>
+  <div class="count" aria-hidden="true"><span id="roomNo">01</span> / 05</div>
+  <!-- the same rooms as a swipe row on phones and for reduced motion -->
+  <div class="rooms-swipe">
+    <h2>Walk <em>through.</em></h2>
+    <div class="row">
+      <figure><img loading="lazy" src="https://images.unsplash.com/photo-1758448755952-42b404bc6f39?w=800&q=60&auto=format&fit=crop" alt="Living room"><figcaption>Living room</figcaption></figure>
+      <figure><img loading="lazy" src="https://images.unsplash.com/photo-1758448511322-8bfc73daf606?w=800&q=60&auto=format&fit=crop" alt="Lounge"><figcaption>Lounge</figcaption></figure>
+      <figure><img loading="lazy" src="https://images.unsplash.com/photo-1757924461488-ef9ad0670978?w=800&q=60&auto=format&fit=crop" alt="Family room"><figcaption>Family room</figcaption></figure>
+      <figure><img loading="lazy" src="https://images.unsplash.com/photo-1758915753451-b478b4e6f920?w=800&q=60&auto=format&fit=crop" alt="Bedroom"><figcaption>Bedroom</figcaption></figure>
+      <figure><img loading="lazy" src="https://images.unsplash.com/photo-1751945965597-71171ec7a458?w=800&q=60&auto=format&fit=crop" alt="Sunlit corner"><figcaption>Sunlit corner</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="pad wrap" id="amenities">
+  <!-- EDIT: keep only amenities that are in the approved plan. -->
+  <div class="shead"><h2 class="split">Everyday, <em>elevated.</em></h2><p>Amenities planned for the way families actually live.</p></div>
+  <div class="amen">
+    <div class="am" data-reveal><svg viewBox="0 0 32 32"><path d="M3 22c3 0 3-2 6.5-2S13 22 16 22s3.5-2 6.5-2 3.5 2 6.5 2M3 27c3 0 3-2 6.5-2S13 27 16 27s3.5-2 6.5-2 3.5 2 6.5 2M10 18V6a3 3 0 0 1 6 0M20 18V6"/></svg><span>Swimming pool</span></div>
+    <div class="am" data-reveal><svg viewBox="0 0 32 32"><path d="M4 16h24M7 11v10M25 11v10M10 13v6M22 13v6"/></svg><span>Fitness centre</span></div>
+    <div class="am" data-reveal><svg viewBox="0 0 32 32"><path d="M6 28V14l10-8 10 8v14M12 28v-8h8v8"/></svg><span>Clubhouse</span></div>
+    <div class="am" data-reveal><svg viewBox="0 0 32 32"><path d="M16 28V14M16 14c-6 0-9-4-9-9 5 0 9 3 9 9zm0 0c6 0 9-4 9-9-5 0-9 3-9 9z"/></svg><span>Landscaped garden</span></div>
+    <div class="am" data-reveal><svg viewBox="0 0 32 32"><circle cx="16" cy="10" r="4"/><path d="M8 28c0-5 4-8 8-8s8 3 8 8"/></svg><span>Kids' play area</span></div>
+    <div class="am" data-reveal><svg viewBox="0 0 32 32"><path d="M16 4 6 8v8c0 6 4 10 10 12 6-2 10-6 10-12V8z"/></svg><span>24×7 security</span></div>
+    <div class="am" data-reveal><svg viewBox="0 0 32 32"><rect x="5" y="9" width="22" height="14" rx="3"/><circle cx="10" cy="23" r="2"/><circle cx="22" cy="23" r="2"/></svg><span>Covered parking</span></div>
+    <div class="am" data-reveal><svg viewBox="0 0 32 32"><path d="M18 3 8 18h8l-2 11 10-15h-8z"/></svg><span>Power backup</span></div>
+  </div>
+</section>
+
+<section class="pad wrap" aria-label="Exterior">
+  <div class="duo">
+    <figure class="reveal-img"><img loading="lazy" data-px src="https://images.unsplash.com/photo-1762180075273-0527bdc7fa85?w=1200&q=60&auto=format&fit=crop" alt="Exterior lit at night (representative)"></figure>
+    <figure class="reveal-img"><img loading="lazy" data-px src="https://images.unsplash.com/photo-1688653802629-5360086bf632?w=900&q=60&auto=format&fit=crop" alt="Villa facade (representative)"></figure>
+  </div>
+</section>
+
+<section class="pad wrap loc" id="location">
+  <div>
+    <span class="eyebrow">Location</span>
+    <h2 class="split" style="font-size:clamp(40px,5vw,80px);margin:14px 0 26px">Close to <em>everything</em> that matters.</h2>
+    <!-- EDIT: real places and honest drive times (check on Google Maps at a normal hour). -->
+    <ul class="near">
+      <li><span>{{NEAR_1}}</span><b>{{NEAR_1_TIME}}</b></li>
+      <li><span>{{NEAR_2}}</span><b>{{NEAR_2_TIME}}</b></li>
+      <li><span>{{NEAR_3}}</span><b>{{NEAR_3_TIME}}</b></li>
+      <li><span>{{NEAR_4}}</span><b>{{NEAR_4_TIME}}</b></li>
+    </ul>
+  </div>
+  <div class="map"><iframe title="Map of {{PROJECT_NAME}}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q={{MAP_QUERY}}&amp;output=embed"></iframe></div>
+</section>
+
+<section class="pad enq" id="enquire">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow" style="color:var(--gold)">Site visits daily</span>
+      <h2 class="split">See it in <em>person.</em></h2>
+      <p>Sample flat open {{HOURS}}. Tell us when you'd like to come and we'll confirm on WhatsApp.</p>
+      <p style="margin-top:22px">Sales office: {{ADDRESS}}<br><a href="tel:+{{PHONE_E164}}" style="color:var(--paper)">{{PHONE}}</a></p>
+    </div>
+    <form id="enqForm" data-reveal>
+      <label>Name<input name="name" required autocomplete="name"></label>
+      <label>Looking for<select name="cfg"><option>{{CONFIG}}</option><option>Just exploring</option></select></label>
+      <label>Preferred visit date<input name="date" type="date"></label>
+      <button class="btn btn-light" type="submit" style="border:0;cursor:pointer;justify-self:start">Request visit on WhatsApp →</button>
+      <a class="btn btn-line" href="{{BROCHURE_URL}}" target="_blank" rel="noopener" style="justify-self:start">Download brochure</a>
+    </form>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="row"><span>© <span id="yr">2026</span> {{BUSINESS_NAME}}</span><span>Website by {{CREDIT}}</span></div>
+  <p>{{RERA_AUTHORITY}} Registration No. {{RERA_NO}}, available on the {{RERA_AUTHORITY}} website. Images are representative or artistic impressions and may differ from the final product. Specifications, prices and amenities are subject to the approved plans and the agreement for sale. This website is not an offer or a contract.</p>
+</footer>
+<a class="wa-float" data-wa="Hi, I'd like to book a site visit." href="https://wa.me/{{WHATSAPP_E164}}" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5.1 10 10 5.2 16 5.2S26.9 10 26.9 15.9 22 26.4 16 26.4zm6-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script>
+window.addEventListener('DOMContentLoaded', () => {
+  const WA = '{{WHATSAPP_E164}}';
+  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const MOBILE = innerWidth < 900;
+  const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  $('#yr').textContent = new Date().getFullYear();
+  $$('[data-wa]').forEach(a => a.href = `https://wa.me/${WA}?text=${encodeURIComponent(a.dataset.wa)}`);
+  $('#enqForm').addEventListener('submit', e => { e.preventDefault(); const f = new FormData(e.target);
+    window.open(`https://wa.me/${WA}?text=${encodeURIComponent(`Hi! I'd like to visit {{PROJECT_NAME}}.\nName: ${f.get('name')}\nLooking for: ${f.get('cfg')}\nDate: ${f.get('date') || 'flexible'}`)}`, '_blank', 'noopener'); });
+  const G = !!(window.gsap && window.ScrollTrigger);
+  if (!G || RM) document.body.classList.add('final-state');
+  if (!G || RM || MOBILE) document.body.classList.add('static');
+  if (!G) return;
+  gsap.registerPlugin(ScrollTrigger);
+  document.documentElement.classList.add('gs');
+  if (RM) return;
+
+  if (window.Lenis) { const lenis = new Lenis({ lerp: .08 }); lenis.on('scroll', ScrollTrigger.update); gsap.ticker.add(t => lenis.raf(t * 1000)); gsap.ticker.lagSmoothing(0);
+    $$('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const t = $(a.getAttribute('href')); if (t) { e.preventDefault(); lenis.scrollTo(t); } })); }
+
+  function split(el) { const label = el.textContent.replace(/\s+/g, ' ').trim();
+    const walk = node => [...node.childNodes].forEach(n => { if (n.nodeType === 3) { const f = document.createDocumentFragment();
+      n.textContent.split(/(\s+)/).forEach(p => { if (!p) return; if (/^\s+$/.test(p)) { f.appendChild(document.createTextNode(' ')); return; }
+        const o = document.createElement('span'); o.className = 'sw'; o.setAttribute('aria-hidden', 'true'); const i = document.createElement('span'); i.textContent = p; o.appendChild(i); f.appendChild(o); });
+      n.replaceWith(f); } else if (n.nodeType === 1) walk(n); });
+    walk(el); el.setAttribute('aria-label', label); return $$('.sw>span', el); }
+
+  /* ---------- hero: frame zooms through to full screen while pinned ---------- */
+  const hw = split($('.zoom h1'));
+  gsap.timeline().from(hw, { yPercent: 110, duration: 1.3, ease: 'expo.out', stagger: .08 })
+    .from('.zoom .meta', { autoAlpha: 0, y: 14, duration: .8 }, .5)
+    .from('.frame', { '--t': '100%', duration: 1.6, ease: 'expo.inOut' }, .2);
+  gsap.timeline({ scrollTrigger: { trigger: '.zoom', start: 'top top', end: MOBILE ? '+=110%' : '+=160%', pin: true, scrub: .8 } })
+    .to('.frame', { '--t': '0%', '--r': '0%', '--b': '0%', '--l': '0%', '--rad': '0px', ease: 'power2.inOut', duration: 1 }, 0)
+    .to('.frame img', { scale: 1, ease: 'none', duration: 1 }, 0)
+    .to('.zoom .title', { yPercent: -18, autoAlpha: 0, duration: .5 }, 0)
+    .to('.frame', { '--shade': 1, duration: .4 }, .6)
+    .to('.over', { autoAlpha: 1, y: 0, duration: .4 }, .7);
+  gsap.set('.over', { y: 40 });
+
+  $$('.split').forEach(h => { if (h.closest('.zoom')) return; const w = split(h);
+    gsap.from(w, { yPercent: 110, duration: 1.2, ease: 'expo.out', stagger: .05, scrollTrigger: { trigger: h, start: 'top 85%', once: true } }); });
+  ScrollTrigger.batch('[data-reveal]', { start: 'top 90%', once: true, onEnter: b => gsap.to(b, { autoAlpha: 1, y: 0, duration: 1, ease: 'power3.out', stagger: .08 }) });
+  $$('.reveal-img').forEach(f => gsap.to(f, { clipPath: 'inset(0 0% 0 0)', duration: 1.5, ease: 'expo.inOut', scrollTrigger: { trigger: f, start: 'top 85%', once: true } }));
+  $$('[data-px]').forEach(img => gsap.fromTo(img, { yPercent: -10 }, { yPercent: 0, ease: 'none', scrollTrigger: { trigger: img.parentNode, start: 'top bottom', end: 'bottom top', scrub: true } }));
+
+  /* ---------- canvas image sequence (desktop) ----------
+     Works with any frame list: 5 room photos (crossfade + slow push-in), or 60-150 numbered
+     frames exported from a video (set FRAMES to those URLs and CROSSFADE = false). */
+  if (!MOBILE) {
+    const FRAMES = [
+      ['https://images.unsplash.com/photo-1758448755952-42b404bc6f39?w=1600&q=60&auto=format&fit=crop', 'Living room'],
+      ['https://images.unsplash.com/photo-1758448511322-8bfc73daf606?w=1600&q=60&auto=format&fit=crop', 'Lounge'],
+      ['https://images.unsplash.com/photo-1757924461488-ef9ad0670978?w=1600&q=60&auto=format&fit=crop', 'Family room'],
+      ['https://images.unsplash.com/photo-1758915753451-b478b4e6f920?w=1600&q=60&auto=format&fit=crop', 'Bedroom'],
+      ['https://images.unsplash.com/photo-1751945965597-71171ec7a458?w=1600&q=60&auto=format&fit=crop', 'Sunlit corner']];
+    const CROSSFADE = true;
+    const cv = $('#seq'), ctx = cv.getContext('2d'); const imgs = []; let ready = 0, prog = 0;
+    const DPR = Math.min(devicePixelRatio || 1, 1.5);
+    const size = () => { cv.width = cv.clientWidth * DPR; cv.height = cv.clientHeight * DPR; draw(); };
+    const cover = (img, a, zoom) => { if (!img || !img.complete || !img.naturalWidth) return; const W = cv.width, H = cv.height;
+      const s = Math.max(W / img.naturalWidth, H / img.naturalHeight) * zoom, w = img.naturalWidth * s, h = img.naturalHeight * s;
+      ctx.globalAlpha = a; ctx.drawImage(img, (W - w) / 2, (H - h) / 2, w, h); };
+    function draw() { const n = FRAMES.length, f = prog * (n - 1), i = Math.floor(f), t = f - i;
+      ctx.globalAlpha = 1; ctx.fillStyle = '#161513'; ctx.fillRect(0, 0, cv.width, cv.height);
+      if (!CROSSFADE) { cover(imgs[Math.round(f)], 1, 1); return; }
+      const ease = t < .5 ? 0 : (t - .5) * 2;                    // hold each room, then blend into the next
+      cover(imgs[i], 1, 1.08 - t * .08);
+      if (i + 1 < n && ease > 0) cover(imgs[i + 1], ease, 1.12 - ease * .04);
+      const k = Math.min(n - 1, Math.round(f)); $('#roomName').textContent = FRAMES[k][1]; $('#roomNo').textContent = String(k + 1).padStart(2, '0'); }
+    // load the first frame now, the rest when the section gets close
+    const load = (i) => { const im = new Image(); im.decoding = 'async'; im.onload = () => { ready++; draw(); }; im.src = FRAMES[i][0]; imgs[i] = im; };
+    load(0);
+    ScrollTrigger.create({ trigger: '.seq', start: 'top 200%', once: true, onEnter: () => FRAMES.forEach((_, i) => i && load(i)) });
+    addEventListener('resize', size); size();
+    ScrollTrigger.create({ trigger: '.seq', start: 'top top', end: '+=' + FRAMES.length * 70 + '%', pin: true, scrub: true, onUpdate: s => { prog = s.progress; draw(); } });
+  }
+});
+</script>
+</body>
+</html>

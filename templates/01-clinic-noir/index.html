@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- TEMPLATE 01 · Clinic Noir · dark cinematic video hero · skin / aesthetics / dermatology / dental-cosmetic -->
+<title>{{BUSINESS_NAME}} · Skin &amp; Aesthetics in {{AREA}}, {{CITY}}</title>
+<meta name="description" content="{{BUSINESS_NAME}} in {{AREA}}, {{CITY}}: consultation-first skin and aesthetic care by {{DOCTOR_NAME}}. Book on WhatsApp or call {{PHONE}}.">
+<link rel="canonical" href="{{SITE_URL}}">
+<meta name="theme-color" content="#0C0B0D">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{BUSINESS_NAME}} · Skin &amp; Aesthetics, {{CITY}}">
+<meta property="og:description" content="Consultation-first skin care in {{AREA}}. Book on WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1665231795856-769fb08a90bc?w=1200&h=630&q=70&auto=format&fit=crop">
+<meta property="og:url" content="{{SITE_URL}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230C0B0D'/%3E%3Ccircle cx='32' cy='32' r='15' fill='none' stroke='%23C8A27C' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1665231795856-769fb08a90bc?w=1600&q=65&auto=format&fit=crop" imagesrcset="https://images.unsplash.com/photo-1665231795856-769fb08a90bc?w=800&q=60&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1665231795856-769fb08a90bc?w=1600&q=65&auto=format&fit=crop 1600w" imagesizes="100vw">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MedicalClinic","name":"{{BUSINESS_NAME}}","telephone":"+{{PHONE_E164}}","url":"{{SITE_URL}}",
+"address":{"@type":"PostalAddress","streetAddress":"{{ADDRESS}}","addressLocality":"{{CITY}}","addressCountry":"IN"},"openingHours":"{{HOURS_SCHEMA}}"}
+</script>
+<style>
+:root{--bg:#0C0B0D;--bg2:#141215;--ink:#EEE7DF;--muted:#A39A91;--gold:#C8A27C;--line:rgba(238,231,223,.12);--glass:rgba(255,255,255,.05);
+--serif:"Instrument Serif",Georgia,serif;--sans:"Inter Tight",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 clamp(15px,1.05vw,17px)/1.6 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--gold);color:#000;padding:8px 12px;z-index:100}.skip:focus{left:8px}
+.wrap{padding:0 var(--pad);max-width:1440px;margin:0 auto}
+.eyebrow{font:500 12px/1.5 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.02;letter-spacing:-.01em}
+em{font-style:italic;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font:600 15px/1 var(--sans);transition:background .3s,color .3s,border-color .3s;will-change:transform}
+.btn-gold{background:var(--gold);color:#16110B}.btn-gold:hover{background:#E0BE98}
+.btn-ghost{border:1px solid rgba(238,231,223,.3);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);background:rgba(255,255,255,.04)}.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+/* grain */
+.grain{position:fixed;inset:-50%;z-index:60;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1.2s steps(6) infinite}
+@keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-4%,3%)}40%{transform:translate(3%,-2%)}60%{transform:translate(-2%,-4%)}80%{transform:translate(4%,2%)}100%{transform:translate(0,0)}}
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:18px var(--pad);transition:background .4s,padding .4s}
+.nav.scrolled{background:rgba(12,11,13,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding-top:12px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.logo{font:400 26px/1 var(--serif);letter-spacing:.01em}
+.nav ul{display:flex;gap:34px;list-style:none;font-size:14px;color:var(--muted)}
+.nav ul a:hover{color:var(--ink)}
+.nav .btn{min-height:42px;padding:0 18px;font-size:14px}
+@media(max-width:860px){.nav ul{display:none}}
+@media(max-width:600px){.hide-sm{display:none}.logo{font-size:22px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:62vw}.hero-foot>span:last-child{display:none}}
+.chip{white-space:nowrap}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:120px var(--pad) 40px;overflow:hidden;isolation:isolate}
+.hero-media{position:absolute;inset:0;z-index:-2}
+.hero-media img,.hero-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-media img{filter:brightness(.55) saturate(.8);transform:scale(1.08)}
+.hero-media video{opacity:0;mix-blend-mode:screen;filter:grayscale(1) sepia(.55) brightness(.9) contrast(1.1);transition:opacity 1.6s}
+.hero-media video.on{opacity:.55}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(120% 80% at 70% 20%,transparent 0,rgba(12,11,13,.35) 50%,rgba(12,11,13,.95) 100%),linear-gradient(180deg,rgba(12,11,13,.6) 0,transparent 30%,rgba(12,11,13,.9) 100%)}
+.hero h1{font-size:clamp(48px,8.6vw,148px);max-width:12ch;margin:18px 0 22px}
+.hero p.lead{max-width:44ch;color:#D9D0C6;font-size:clamp(16px,1.3vw,19px)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero-foot{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;padding-right:76px;margin-top:clamp(40px,8vh,90px);padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.chip{display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border-radius:999px;background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--ink)}
+.chip b{color:var(--gold);font-weight:600}
+.scrollcue{display:flex;align-items:center;gap:10px}
+.scrollcue i{width:1px;height:42px;background:linear-gradient(var(--gold),transparent);animation:cue 2s infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media(max-width:600px){.hero-foot .scrollcue{display:none}}
+/* split text */
+.sw{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .1em;margin:0 -.04em -.1em}.sw>span{display:inline-block}
+/* statement */
+.statement{padding-block:clamp(90px,16vh,180px)}
+.statement p{font:400 clamp(30px,4.4vw,68px)/1.12 var(--serif);max-width:20ch}
+.statement .hl{color:rgba(238,231,223,.18);transition:color .2s}
+.statement .hl.lit{color:var(--ink)}
+/* section head */
+.shead{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:clamp(36px,5vw,64px);flex-wrap:wrap}
+.shead h2{font-size:clamp(40px,5.6vw,88px);max-width:14ch}
+.shead p{max-width:38ch;color:var(--muted)}
+/* treatments */
+.treat{padding-block:40px clamp(80px,12vh,140px)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:980px){.grid3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.grid3{grid-template-columns:1fr}}
+.card{position:relative;border-radius:22px;overflow:hidden;background:var(--bg2);border:1px solid var(--line);display:flex;flex-direction:column}
+.card figure{aspect-ratio:4/3;overflow:hidden}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1);filter:saturate(.85)}
+.card:hover img{transform:scale(1.07)}
+.card .body{padding:22px 22px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:30px}
+.card p{color:var(--muted);font-size:15px;flex:1}
+.card .ask{margin-top:10px;font-size:14px;color:var(--gold);display:inline-flex;gap:8px;align-items:center}
+.card .ask:hover{gap:14px}
+/* marquee */
+.marquee{border-block:1px solid var(--line);overflow:hidden;padding:22px 0;white-space:nowrap}
+.marquee .track{display:inline-flex;gap:48px;animation:mq 38s linear infinite;font:italic 400 clamp(26px,3vw,44px)/1 var(--serif);color:var(--muted)}
+.marquee .track span::after{content:"✦";font-style:normal;color:var(--gold);margin-left:48px;font-size:.5em;vertical-align:middle}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* process (pinned) */
+.process{padding-block:clamp(80px,12vh,140px)}
+.pin-wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(30px,6vw,100px);align-items:center;min-height:100vh}
+.step-num{font:400 clamp(120px,18vw,280px)/1 var(--serif);color:var(--gold);position:relative;height:1.05em;overflow:hidden;margin-top:10px}
+.step-num span{position:absolute;left:0;top:0;line-height:1.05}
+.step-num span+span{opacity:0}
+.steps{position:relative}
+.step{padding:28px 0;border-top:1px solid var(--line)}
+.step h3{font-size:clamp(30px,3vw,46px);margin-bottom:10px}
+.step p{color:var(--muted);max-width:44ch}
+.bar{height:2px;background:var(--line);margin-top:30px;position:relative;overflow:hidden}.bar i{position:absolute;inset:0;background:var(--gold);transform:scaleX(0);transform-origin:left}
+@media(max-width:900px){.pin-wrap{grid-template-columns:1fr;min-height:0}.step-num{display:none}}
+/* before/after */
+.ba{padding-block:clamp(60px,10vh,120px)}
+.ba-box{position:relative;aspect-ratio:16/8;border-radius:24px;overflow:hidden;border:1px solid var(--line);--pos:50%;touch-action:pan-y;user-select:none}
+@media(max-width:700px){.ba-box{aspect-ratio:4/5}}
+.ba-box img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba-box .before{filter:saturate(.6) contrast(.9) brightness(.92) sepia(.15);clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.ba-handle{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;background:var(--ink);transform:translateX(-1px)}
+.ba-handle::after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;background:rgba(12,11,13,.6);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(238,231,223,.4);display:grid;place-items:center;font-size:20px}
+.ba-box input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba-tag{position:absolute;top:16px;padding:6px 12px;border-radius:99px;background:rgba(12,11,13,.6);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.ba-note{margin-top:14px;font-size:13px;color:var(--muted)}
+/* doctor */
+.doc{padding-block:clamp(80px,12vh,140px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+@media(max-width:900px){.doc{grid-template-columns:1fr}}
+.doc .ph{border-radius:24px;overflow:hidden;aspect-ratio:4/5;clip-path:inset(0 0 0 0 round 24px)}
+.doc .ph img{width:100%;height:115%;object-fit:cover}
+.doc h2{font-size:clamp(40px,5vw,76px);margin:14px 0 18px}
+.doc .creds{color:var(--muted);margin-bottom:26px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.stat{padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--glass)}
+.stat b{display:block;font:400 clamp(44px,4.4vw,64px)/1 var(--serif);color:var(--ink)}
+.stat span{font-size:13px;color:var(--muted)}
+/* reviews */
+.reviews{padding-block:clamp(60px,10vh,120px)}
+.rv{padding:28px;border-radius:22px;background:linear-gradient(160deg,rgba(200,162,124,.1),rgba(255,255,255,.02));border:1px solid var(--line);backdrop-filter:blur(10px)}
+.rv p{font:italic 400 clamp(21px,1.8vw,26px)/1.3 var(--serif);margin-bottom:18px}
+.rv cite{font-style:normal;font-size:14px;color:var(--muted)}
+.stars{color:var(--gold);letter-spacing:3px;margin-bottom:14px}
+/* visit */
+.visit{padding-block:clamp(60px,10vh,120px);display:grid;grid-template-columns:1fr 1.3fr;gap:30px}
+@media(max-width:900px){.visit{grid-template-columns:1fr}}
+.visit dl{display:grid;gap:22px;margin-top:26px}
+.visit dt{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.map{border-radius:24px;overflow:hidden;border:1px solid var(--line);min-height:380px;background:var(--bg2)}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;filter:invert(.9) hue-rotate(180deg) saturate(.4) brightness(.95)}
+/* final cta */
+.final{padding-block:clamp(100px,18vh,200px);text-align:center;position:relative;overflow:hidden}
+.final h2{font-size:clamp(52px,9vw,150px);margin:18px auto 34px;max-width:12ch}
+.final .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.final::before{content:"";position:absolute;width:70vmax;height:70vmax;left:50%;top:50%;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(200,162,124,.16),transparent 60%);z-index:-1}
+footer{border-top:1px solid var(--line);padding:40px var(--pad) 100px;font-size:13px;color:var(--muted);display:grid;gap:14px}
+footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer a:hover{color:var(--ink)}
+/* floating whatsapp */
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:55;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+/* cursor */
+.cursor{position:fixed;left:0;top:0;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:var(--gold);pointer-events:none;z-index:90;mix-blend-mode:difference;transition:width .25s,height .25s,margin .25s;display:none}
+.cursor.big{width:56px;height:56px;margin:-28px 0 0 -28px}
+@media(hover:hover) and (pointer:fine){.has-cursor .cursor{display:block}}
+.cursor{opacity:0}.cursor.live{opacity:1}
+/* reveal initial state only when JS + GSAP are present */
+.gs [data-reveal]{opacity:0;transform:translateY(40px)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.gs [data-reveal]{opacity:1;transform:none}.hero-media video{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a href="#top" class="logo" aria-label="{{BUSINESS_NAME}} home">{{BUSINESS_NAME}}</a>
+  <nav aria-label="Main"><ul><li><a href="#treatments">Treatments</a></li><li><a href="#process">First visit</a></li><li><a href="#doctor">Doctor</a></li><li><a href="#visit">Visit</a></li></ul></nav>
+  <a class="btn btn-ghost magnetic" href="tel:+{{PHONE_E164}}">Call<span class="hide-sm">&nbsp;{{PHONE}}</span></a>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="hero-media" aria-hidden="true">
+    <img src="https://images.unsplash.com/photo-1665231795856-769fb08a90bc?w=1600&q=65&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1665231795856-769fb08a90bc?w=800&q=60&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1665231795856-769fb08a90bc?w=1600&q=65&auto=format&fit=crop 1600w" sizes="100vw" alt="" fetchpriority="high" width="1600" height="1067">
+    <!-- Video loads only on desktop, after the page is ready. Swap data-src for the client's own clip (keep it under ~4 MB, muted, 8-15 s loop). -->
+    <video muted loop playsinline preload="none" data-src="https://videos.pexels.com/video-files/7565814/7565814-sd_960_506_25fps.mp4"></video>
+  </div>
+  <span class="eyebrow">{{AREA}}, {{CITY}} · Skin &amp; Aesthetics</span>
+  <h1 class="split">Skin that looks <em>rested,</em> not retouched.</h1>
+  <p class="lead" data-hero-fade>Consultation-first skin care by {{DOCTOR_NAME}}. We listen, examine and explain before anything is done.</p>
+  <div class="ctas" data-hero-fade>
+    <a class="btn btn-gold magnetic" data-wa="Hi, I'd like to book a skin consultation." href="https://wa.me/{{WHATSAPP_E164}}">Book on WhatsApp →</a>
+    <a class="btn btn-ghost magnetic" href="tel:+{{PHONE_E164}}">Call the clinic</a>
+  </div>
+  <div class="hero-foot" data-hero-fade>
+    <span class="chip"><b>{{GOOGLE_RATING}} ★</b> {{REVIEW_COUNT}} Google reviews</span>
+    <span class="scrollcue"><i></i>Scroll</span>
+    <span>{{HOURS_SHORT}}</span>
+  </div>
+</section>
+
+<section class="statement wrap" aria-label="Our approach">
+  <span class="eyebrow">Our approach</span>
+  <p class="highlight-words" style="margin-top:22px">We treat skin the way a good doctor treats anything: diagnosis first, the gentlest option that works, and honest advice about what will not.</p>
+</section>
+
+<section class="treat wrap" id="treatments">
+  <div class="shead"><h2>Treatments, <em>explained</em> before they begin.</h2><p>Every plan starts with a consultation. <!-- EDIT: replace these six with the clinic's real services. Never add prices unless the client gives them. --></p></div>
+  <div class="grid3">
+    <article class="card" data-reveal><figure><img loading="lazy" decoding="async" width="900" height="675" src="https://images.unsplash.com/photo-1713085085470-fba013d67e65?w=900&q=60&auto=format&fit=crop" alt="Medical facial in progress"></figure><div class="body"><h3>Medical facials</h3><p>Deep-cleansing and hydrating facials chosen for your skin type.</p><a class="ask" data-wa="Hi, I'd like to know about medical facials." href="https://wa.me/{{WHATSAPP_E164}}">Ask about this →</a></div></article>
+    <article class="card" data-reveal><figure><img loading="lazy" decoding="async" width="900" height="675" src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=900&q=60&auto=format&fit=crop" alt="Skin assessment close-up"></figure><div class="body"><h3>Acne &amp; scar care</h3><p>Treatment plans for active acne and the marks it leaves behind.</p><a class="ask" data-wa="Hi, I'd like to know about acne and scar treatment." href="https://wa.me/{{WHATSAPP_E164}}">Ask about this →</a></div></article>
+    <article class="card" data-reveal><figure><img loading="lazy" decoding="async" width="900" height="675" src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=900&q=60&auto=format&fit=crop" alt="Skincare serums on a shelf"></figure><div class="body"><h3>Pigmentation</h3><p>For uneven tone, tanning and melasma, with sun-care guidance.</p><a class="ask" data-wa="Hi, I'd like to know about pigmentation treatment." href="https://wa.me/{{WHATSAPP_E164}}">Ask about this →</a></div></article>
+    <article class="card" data-reveal><figure><img loading="lazy" decoding="async" width="900" height="675" src="https://images.unsplash.com/photo-1785861084191-3600dfc2a6d6?w=900&q=60&auto=format&fit=crop" alt="Doctor examining a patient's skin"></figure><div class="body"><h3>Laser hair reduction</h3><p>Session plans matched to your skin and hair type.</p><a class="ask" data-wa="Hi, I'd like to know about laser hair reduction." href="https://wa.me/{{WHATSAPP_E164}}">Ask about this →</a></div></article>
+    <article class="card" data-reveal><figure><img loading="lazy" decoding="async" width="900" height="675" src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=900&q=60&auto=format&fit=crop" alt="Facial massage during a treatment"></figure><div class="body"><h3>Anti-ageing consults</h3><p>Fine lines, texture and firmness, with realistic expectations.</p><a class="ask" data-wa="Hi, I'd like an anti-ageing consultation." href="https://wa.me/{{WHATSAPP_E164}}">Ask about this →</a></div></article>
+    <article class="card" data-reveal><figure><img loading="lazy" decoding="async" width="900" height="675" src="https://images.unsplash.com/photo-1781513144825-aa1e284c5950?w=900&q=60&auto=format&fit=crop" alt="Bright clinic reception"></figure><div class="body"><h3>Hair-fall clinic</h3><p>Scalp assessment and a plan for thinning or shedding hair.</p><a class="ask" data-wa="Hi, I'd like to know about hair-fall treatment." href="https://wa.me/{{WHATSAPP_E164}}">Ask about this →</a></div></article>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track"><span>Consultation first</span><span>Doctor-led care</span><span>Clear aftercare</span><span>Hygiene you can see</span><span>Consultation first</span><span>Doctor-led care</span><span>Clear aftercare</span><span>Hygiene you can see</span></div></div>
+
+<section class="process wrap" id="process">
+  <div class="pin-wrap">
+    <div>
+      <span class="eyebrow">Your first visit</span>
+      <div class="step-num" aria-hidden="true"><span>01</span><span>02</span><span>03</span></div>
+      <div class="bar" aria-hidden="true"><i></i></div>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Listen &amp; examine</h3><p>We ask about your skin history, routine and goals, then examine under good light.</p></div>
+      <div class="step"><h3>A plan in plain words</h3><p>You get options, the number of sessions to expect and what each one feels like.</p></div>
+      <div class="step"><h3>Treat &amp; follow up</h3><p>Treatment on your schedule, written aftercare, and a check-in on WhatsApp.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="ba wrap" aria-labelledby="ba-h">
+  <div class="shead"><h2 id="ba-h">Drag to <em>compare.</em></h2><p>Real results vary from person to person.</p></div>
+  <div class="ba-box" id="ba">
+    <!-- EDIT: replace both images with the clinic's own before/after photos, shared with written patient consent. Keep the note below until then. -->
+    <img class="after" loading="lazy" src="https://images.unsplash.com/photo-1713085085470-fba013d67e65?w=1400&q=60&auto=format&fit=crop" alt="After treatment (illustrative)">
+    <img class="before" loading="lazy" src="https://images.unsplash.com/photo-1713085085470-fba013d67e65?w=1400&q=60&auto=format&fit=crop" alt="Before treatment (illustrative)">
+    <span class="ba-tag" style="left:16px">Before</span><span class="ba-tag" style="right:16px">After</span>
+    <div class="ba-handle" aria-hidden="true"></div>
+    <input type="range" min="0" max="100" value="50" aria-label="Compare before and after">
+  </div>
+  <p class="ba-note">Illustrative demo images. Replace with consented patient photos before going live.</p>
+</section>
+
+<section class="doc wrap" id="doctor">
+  <div class="ph" data-reveal><img loading="lazy" decoding="async" data-parallax src="https://images.unsplash.com/photo-1731514709874-30eead90613b?w=1000&q=60&auto=format&fit=crop" alt="Inside {{BUSINESS_NAME}}" width="1000" height="1250"></div>
+  <div>
+    <span class="eyebrow">Your doctor</span>
+    <h2 class="split">{{DOCTOR_NAME}}</h2>
+    <p class="creds" data-reveal>{{DOCTOR_QUALIFICATIONS}} · Reg. No. {{DOCTOR_REG_NO}}</p>
+    <p data-reveal style="max-width:46ch;margin-bottom:28px">{{DOCTOR_BIO}}</p>
+    <div class="stats" data-reveal>
+      <div class="stat"><b data-count="{{YEARS_EXPERIENCE}}">{{YEARS_EXPERIENCE}}</b><span>years in practice</span></div>
+      <div class="stat"><b data-count="{{REVIEW_COUNT}}">{{REVIEW_COUNT}}</b><span>Google reviews</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews wrap" aria-labelledby="rv-h">
+  <!-- EDIT: paste 3 real Google reviews (first name + initial). If there are none, delete this whole section. -->
+  <div class="shead"><h2 id="rv-h">In their <em>words.</em></h2><p>From our Google reviews.</p></div>
+  <div class="grid3">
+    <figure class="rv" data-reveal><div class="stars" aria-label="5 stars">★★★★★</div><p>“{{REVIEW_1_TEXT}}”</p><cite>{{REVIEW_1_NAME}}</cite></figure>
+    <figure class="rv" data-reveal><div class="stars" aria-label="5 stars">★★★★★</div><p>“{{REVIEW_2_TEXT}}”</p><cite>{{REVIEW_2_NAME}}</cite></figure>
+    <figure class="rv" data-reveal><div class="stars" aria-label="5 stars">★★★★★</div><p>“{{REVIEW_3_TEXT}}”</p><cite>{{REVIEW_3_NAME}}</cite></figure>
+  </div>
+</section>
+
+<section class="visit wrap" id="visit">
+  <div>
+    <span class="eyebrow">Visit</span>
+    <h2 style="font-size:clamp(40px,5vw,76px);margin-top:14px">Find us in <em>{{AREA}}.</em></h2>
+    <dl>
+      <div><dt>Address</dt><dd>{{ADDRESS}}</dd></div>
+      <div><dt>Hours</dt><dd>{{HOURS}}</dd></div>
+      <div><dt>Phone</dt><dd><a href="tel:+{{PHONE_E164}}">{{PHONE}}</a></dd></div>
+    </dl>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px"><a class="btn btn-gold" href="{{MAPS_LINK}}" target="_blank" rel="noopener">Get directions</a><a class="btn btn-ghost" data-wa="Hi, I'd like to book a visit." href="https://wa.me/{{WHATSAPP_E164}}">WhatsApp us</a></div>
+  </div>
+  <div class="map"><iframe title="Map to {{BUSINESS_NAME}}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q={{MAP_QUERY}}&amp;output=embed"></iframe></div>
+</section>
+
+<section class="final wrap">
+  <span class="eyebrow">Appointments</span>
+  <h2 class="split">Begin with a <em>conversation.</em></h2>
+  <div class="ctas"><a class="btn btn-gold magnetic" data-wa="Hi, I'd like to book a skin consultation." href="https://wa.me/{{WHATSAPP_E164}}">Book on WhatsApp →</a><a class="btn btn-ghost magnetic" href="tel:+{{PHONE_E164}}">Call {{PHONE}}</a></div>
+</section>
+</main>
+
+<footer>
+  <div class="row"><span>© <span id="yr">2026</span> {{BUSINESS_NAME}}, {{CITY}}</span><span><a href="mailto:{{EMAIL}}">{{EMAIL}}</a> · <a href="{{INSTAGRAM_URL}}" target="_blank" rel="noopener">Instagram</a></span></div>
+  <div class="row"><span>Information on this site is general and is not medical advice. Results vary from person to person. We do not share your contact details.</span><span>Website by {{CREDIT}}</span></div>
+</footer>
+
+<a class="wa-float" data-wa="Hi, I'd like to book a skin consultation." href="https://wa.me/{{WHATSAPP_E164}}" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5.1 10 10 5.2 16 5.2S26.9 10 26.9 15.9 22 26.4 16 26.4zm6-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script>
+window.addEventListener('DOMContentLoaded', () => {
+  const WA = '{{WHATSAPP_E164}}';
+  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const FINE = matchMedia('(hover:hover) and (pointer:fine)').matches;
+  const G = !!(window.gsap && window.ScrollTrigger);
+  const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // WhatsApp links with a pre-filled message
+  $$('[data-wa]').forEach(a => a.href = `https://wa.me/${WA}?text=${encodeURIComponent(a.dataset.wa)}`);
+
+  // nav state
+  const nav = $('#nav');
+  const onScroll = () => nav.classList.toggle('scrolled', scrollY > 40);
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  // before/after slider (works without GSAP)
+  const ba = $('#ba'), range = ba && $('input', ba);
+  if (range) range.addEventListener('input', () => ba.style.setProperty('--pos', range.value + '%'));
+
+  // hero video: desktop + not reduced motion + not data-saver
+  const v = $('.hero-media video');
+  const saveData = navigator.connection && navigator.connection.saveData;
+  if (v && !RM && !saveData && innerWidth >= 900) {
+    addEventListener('load', () => { v.src = v.dataset.src; v.play().then(() => v.classList.add('on')).catch(() => {}); });
+  }
+
+  // split text into word masks (keeps inner tags like <em>)
+  function split(el) {
+    const label = el.textContent.replace(/\s+/g, ' ').trim();
+    const walk = node => [...node.childNodes].forEach(n => {
+      if (n.nodeType === 3) {
+        const f = document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach(p => {
+          if (!p) return;
+          if (/^\s+$/.test(p)) { f.appendChild(document.createTextNode(' ')); return; }
+          const o = document.createElement('span'); o.className = 'sw'; o.setAttribute('aria-hidden', 'true');
+          const i = document.createElement('span'); i.textContent = p; o.appendChild(i); f.appendChild(o);
+        });
+        n.replaceWith(f);
+      } else if (n.nodeType === 1) walk(n);
+    });
+    walk(el); el.setAttribute('aria-label', label);
+    return $$('.sw>span', el);
+  }
+
+  // counters (plain fallback if GSAP missing)
+  const counters = $$('[data-count]').filter(el => !isNaN(parseFloat(el.dataset.count)));
+
+  if (!G) return; // page is fully usable without animation
+  gsap.registerPlugin(ScrollTrigger);
+  document.documentElement.classList.add('gs');
+
+  if (RM) { $$('[data-reveal]').forEach(el => { el.style.opacity = 1; el.style.transform = 'none'; }); return; }
+
+  // Lenis smooth scroll synced with ScrollTrigger
+  if (window.Lenis) {
+    const lenis = new Lenis({ lerp: 0.1 });
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add(t => lenis.raf(t * 1000)); gsap.ticker.lagSmoothing(0);
+    $$('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const t = $(a.getAttribute('href')); if (t) { e.preventDefault(); lenis.scrollTo(t, { offset: -60 }); } }));
+  }
+
+  // hero intro
+  const words = split($('.hero h1'));
+  gsap.timeline({ defaults: { ease: 'power4.out' } })
+    .from('.hero-media img', { scale: 1.25, duration: 2.4, ease: 'power2.out' }, 0)
+    .from('.hero .eyebrow', { y: 20, autoAlpha: 0, duration: .8 }, .2)
+    .from(words, { yPercent: 115, duration: 1.2, stagger: .07 }, .3)
+    .from('[data-hero-fade]', { y: 24, autoAlpha: 0, duration: 1, stagger: .12 }, .9);
+  // hero parallax out
+  gsap.to('.hero-media', { yPercent: 18, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+
+  // statement: words light up as you scroll
+  const st = $('.highlight-words');
+  const sw = split(st); sw.forEach(s => s.classList.add('hl'));
+  ScrollTrigger.create({ trigger: st, start: 'top 75%', end: 'bottom 45%', scrub: true,
+    onUpdate: self => { const n = Math.round(self.progress * sw.length); sw.forEach((s, i) => s.classList.toggle('lit', i < n)); } });
+
+  // other split headings
+  $$('.split').forEach(h => { if (h.closest('.hero')) return; const w = split(h);
+    gsap.from(w, { yPercent: 115, duration: 1.1, ease: 'power4.out', stagger: .06, scrollTrigger: { trigger: h, start: 'top 85%', once: true } }); });
+
+  // reveals
+  ScrollTrigger.batch('[data-reveal]', { start: 'top 88%', once: true,
+    onEnter: els => gsap.to(els, { autoAlpha: 1, y: 0, duration: 1, ease: 'power3.out', stagger: .1, overwrite: true }) });
+
+  // doctor image parallax
+  gsap.to('[data-parallax]', { yPercent: -12, ease: 'none', scrollTrigger: { trigger: '.doc', start: 'top bottom', end: 'bottom top', scrub: true } });
+
+  // counters
+  counters.forEach(el => { const end = parseFloat(el.dataset.count), o = { v: 0 };
+    gsap.to(o, { v: end, duration: 2, ease: 'power2.out', scrollTrigger: { trigger: el, start: 'top 90%', once: true },
+      onUpdate: () => el.textContent = Math.round(o.v).toLocaleString('en-IN') }); });
+
+  // pinned process (desktop only)
+  const mm = gsap.matchMedia();
+  mm.add('(min-width: 901px)', () => {
+    const steps = $$('.step'), nums = $$('.step-num span');
+    gsap.set(nums, { yPercent: i => i ? 125 : 0, opacity: 1 });
+    gsap.set(steps, { autoAlpha: i => i ? .25 : 1 });
+    const tl = gsap.timeline({ scrollTrigger: { trigger: '.process', start: 'top top', end: '+=180%', pin: true, scrub: .6 } });
+    tl.to('.bar i', { scaleX: 1, ease: 'none', duration: 2 }, 0);
+    [1, 2].forEach(i => {
+      tl.to(nums[i - 1], { yPercent: -125, duration: .5 }, i - .5).to(nums[i], { yPercent: 0, duration: .5 }, i - .5)
+        .to(steps[i - 1], { autoAlpha: .25, duration: .4 }, i - .5).to(steps[i], { autoAlpha: 1, duration: .4 }, i - .5);
+    });
+  });
+
+  // magnetic buttons + cursor (fine pointers only)
+  if (FINE) {
+    $$('.magnetic').forEach(b => {
+      const x = gsap.quickTo(b, 'x', { duration: .4, ease: 'power3' }), y = gsap.quickTo(b, 'y', { duration: .4, ease: 'power3' });
+      b.addEventListener('mousemove', e => { const r = b.getBoundingClientRect(); x((e.clientX - r.left - r.width / 2) * .3); y((e.clientY - r.top - r.height / 2) * .4); });
+      b.addEventListener('mouseleave', () => { x(0); y(0); });
+    });
+    document.body.classList.add('has-cursor');
+    const c = $('.cursor'), cx = gsap.quickTo(c, 'x', { duration: .2 }), cy = gsap.quickTo(c, 'y', { duration: .2 });
+    addEventListener('mousemove', e => { c.classList.add('live'); cx(e.clientX); cy(e.clientY); });
+    $$('a,button,input').forEach(a => { a.addEventListener('mouseenter', () => c.classList.add('big')); a.addEventListener('mouseleave', () => c.classList.remove('big')); });
+  }
+});
+</script>
+</body>
+</html>

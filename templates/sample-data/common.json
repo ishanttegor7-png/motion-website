@@ -1,0 +1,7 @@
+{
+ "AREA":"Bandra West","CITY":"Mumbai","PHONE":"+91 90000 00000","PHONE_E164":"919000000000","WHATSAPP_E164":"919000000000",
+ "EMAIL":"hello@example.com","SITE_URL":"https://example.pages.dev","INSTAGRAM_URL":"https://instagram.com/","CREDIT":"Tech Ishant",
+ "MAP_QUERY":"Bandra+West+Mumbai","MAPS_LINK":"https://maps.google.com/?q=Bandra+West+Mumbai","ADDRESS":"Shop 4, Sample Building, Hill Road, Bandra West, Mumbai 400050",
+ "HOURS":"Mon–Sat 10:00–20:00 · Sunday closed","HOURS_SHORT":"Open Mon–Sat, 10 am–8 pm","HOURS_SCHEMA":"Mo-Sa 10:00-20:00",
+ "GOOGLE_RATING":"4.9","REVIEW_COUNT":"320"
+}

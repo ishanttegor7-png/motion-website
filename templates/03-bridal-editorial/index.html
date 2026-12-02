@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- TEMPLATE 03 · Ivory Atelier · light editorial, preloader, clip-path reveals, hover-image menu · bridal makeup / salon / mehendi / boutique / jewellery -->
+<title>{{BUSINESS_NAME}} · Bridal &amp; Party Makeup in {{AREA}}, {{CITY}}</title>
+<meta name="description" content="{{BUSINESS_NAME}}: bridal, engagement and party makeup and hair in {{AREA}}, {{CITY}}. Check your date on WhatsApp.">
+<link rel="canonical" href="{{SITE_URL}}">
+<meta name="theme-color" content="#F4EEE6">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{BUSINESS_NAME}} · Bridal makeup, {{CITY}}">
+<meta property="og:description" content="Bridal looks that still feel like you. Check your date on WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1770747874505-67d0a43379d5?w=1200&h=630&q=70&auto=format&fit=crop">
+<meta property="og:url" content="{{SITE_URL}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23B4533F'/%3E%3Cpath d='M32 14c6 8 10 14 10 20a10 10 0 0 1-20 0c0-6 4-12 10-20z' fill='%23F4EEE6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BeautySalon","name":"{{BUSINESS_NAME}}","telephone":"+{{PHONE_E164}}","url":"{{SITE_URL}}","address":{"@type":"PostalAddress","streetAddress":"{{ADDRESS}}","addressLocality":"{{CITY}}","addressCountry":"IN"},"openingHours":"{{HOURS_SCHEMA}}"}
+</script>
+<script>try{if(!sessionStorage.getItem("seenPre")&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("js-pre")}catch(e){}</script>
+<style>
+:root{--bg:#F4EEE6;--bg2:#EDE4D8;--ink:#23140F;--muted:#7B6A60;--rose:#B4533F;--gold:#A98547;--line:rgba(35,20,15,.14);
+--serif:"Cormorant Garamond",Georgia,serif;--sans:"Manrope",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 clamp(15px,1.05vw,17px)/1.65 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:8px 12px;z-index:200}.skip:focus{left:8px}
+.wrap{padding-inline:var(--pad);max-width:1440px;margin:0 auto}
+.kicker{font:600 11px/1.6 var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--rose)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:.98;letter-spacing:-.015em}
+em{font-style:italic;color:var(--rose)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;font:600 14px/1 var(--sans);letter-spacing:.04em;transition:background .3s,color .3s}
+.btn-ink{background:var(--ink);color:var(--bg)}.btn-ink:hover{background:var(--rose)}
+.btn-line{border:1px solid var(--ink)}.btn-line:hover{background:var(--ink);color:var(--bg)}
+/* preloader */
+.pre{position:fixed;inset:0;z-index:150;background:var(--ink);color:var(--bg);display:none;place-items:center}
+.js-pre .pre{display:grid;animation:preOut .3s 4s forwards}
+@keyframes preOut{to{opacity:0;visibility:hidden}}
+.pre span{font:italic 400 clamp(40px,7vw,96px)/1 var(--serif);overflow:hidden;display:block;padding:0 .1em .1em}
+.pre span i{display:inline-block;font-style:inherit}
+/* nav */
+.nav{position:fixed;inset:0 0 auto;z-index:60;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px var(--pad);transition:background .4s,box-shadow .4s}
+.nav.scrolled{background:rgba(244,238,230,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+.logo{font:italic 500 26px/1 var(--serif);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.nav ul{display:flex;gap:30px;list-style:none;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.nav ul a:hover{color:var(--rose)}
+.nav .btn{min-height:42px;padding:0 18px;flex:none}
+@media(max-width:900px){.nav ul{display:none}}
+@media(max-width:600px){.logo{font-size:22px}}
+/* hero */
+.hero{min-height:100svh;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,5vw,80px);align-items:end;padding-block:120px 60px;position:relative}
+.hero h1{font-size:clamp(54px,8.4vw,150px);margin:22px 0 28px}
+.hero .lead{max-width:40ch;color:var(--muted);font-size:clamp(16px,1.25vw,19px)}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hero-art{position:relative}
+.arch{position:relative;aspect-ratio:3/4.2;border-radius:999px 999px 18px 18px;overflow:hidden;background:var(--bg2)}
+.arch img{width:100%;height:100%;object-fit:cover;transform:scale(1.12)}
+.badge{position:absolute;left:-58px;bottom:12%;width:132px;height:132px;border-radius:50%;background:var(--bg);display:grid;place-items:center;box-shadow:0 10px 40px rgba(35,20,15,.12)}
+.badge svg{width:118px;height:118px;animation:rot 18s linear infinite}
+.badge b{position:absolute;font:italic 500 30px/1 var(--serif);color:var(--rose)}
+@keyframes rot{to{transform:rotate(360deg)}}
+@media(max-width:900px){.hero{grid-template-columns:1fr;align-items:start;padding-top:100px}.hero-art{order:-1;max-width:440px;width:78%;margin:0 auto}.badge{left:-22px;width:104px;height:104px}.badge svg{width:92px;height:92px}}
+/* clip reveal */
+.gs .clip{clip-path:inset(100% 0 0 0)}
+.sw{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .05em .14em;margin:0 -.05em -.14em}.sw>span{display:inline-block}
+/* marquee */
+.marquee{overflow:hidden;white-space:nowrap;border-block:1px solid var(--line);padding-block:18px;background:var(--bg2)}
+.marquee .track{display:inline-flex;gap:40px;animation:mq 34s linear infinite;font:italic 400 clamp(30px,4vw,60px)/1 var(--serif)}
+.marquee .track span::after{content:"—";margin-left:40px;color:var(--gold);font-style:normal}
+@keyframes mq{to{transform:translateX(-50%)}}
+section.pad{padding-block:clamp(80px,13vh,150px)}
+.shead{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:end;margin-bottom:clamp(34px,5vw,70px)}
+.shead h2{font-size:clamp(44px,6vw,100px)}
+.shead p{color:var(--muted);max-width:42ch;justify-self:end}
+@media(max-width:800px){.shead{grid-template-columns:1fr}.shead p{justify-self:start}}
+/* menu list */
+.menu{list-style:none;border-top:1px solid var(--ink)}
+.menu li{border-bottom:1px solid var(--line)}
+.menu a{display:grid;grid-template-columns:70px 1fr 1fr 40px;gap:20px;align-items:center;padding:clamp(18px,2.4vw,30px) 0;transition:padding .4s,color .3s}
+.menu a:hover{padding-left:18px;color:var(--rose)}
+.menu .n{font:500 13px/1 var(--sans);color:var(--muted)}
+.menu h3{font-size:clamp(30px,3.6vw,56px)}
+.menu p{color:var(--muted);font-size:15px}
+.menu .arr{font-size:24px;justify-self:end}
+.menu .thumb{display:none}
+@media(max-width:800px){.menu a{grid-template-columns:64px 1fr;grid-template-areas:"t h" "t p"}.menu .n,.menu .arr{display:none}.menu .thumb{display:block;grid-area:t;width:64px;height:80px;border-radius:40px 40px 8px 8px;object-fit:cover}.menu h3{grid-area:h}.menu p{grid-area:p}}
+.float-img{position:fixed;left:0;top:0;width:260px;height:340px;border-radius:130px 130px 14px 14px;overflow:hidden;pointer-events:none;z-index:40;opacity:0;transform:scale(.8);display:none}
+.float-img img{width:100%;height:100%;object-fit:cover}
+@media(hover:hover) and (pointer:fine) and (min-width:801px){.float-img{display:block}}
+/* lookbook */
+.look{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:start}
+.look figure{overflow:hidden;border-radius:14px}
+.look img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.look .c2{margin-top:120px}.look .c3{margin-top:40px}
+.look .col{display:grid;gap:18px}
+.look figcaption{font:italic 400 18px/1.3 var(--serif);color:var(--muted);padding-top:8px}
+@media(max-width:800px){.look{grid-template-columns:1fr 1fr}.look .c3{display:none}.look .c2{margin-top:60px}}
+/* packages */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:900px){.grid3{grid-template-columns:1fr}}
+.pkg{border:1px solid var(--line);border-radius:22px;padding:32px;display:flex;flex-direction:column;gap:14px;background:rgba(255,255,255,.35)}
+.pkg.feat{background:var(--ink);color:var(--bg)}.pkg.feat .muted{color:#BDAEA3}
+.pkg h3{font-size:40px}
+.pkg .from{font:600 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.pkg .price{font:400 44px/1 var(--serif)}
+.pkg ul{list-style:none;display:grid;gap:8px;flex:1}
+.pkg li{padding-left:18px;position:relative}.pkg li::before{content:"✦";position:absolute;left:0;color:var(--gold);font-size:11px;top:5px}
+.muted{color:var(--muted)}
+/* process */
+.proc{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;position:relative;padding-top:40px}
+.proc::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:var(--line)}
+.proc .line{position:absolute;left:0;right:0;top:0;height:1px;background:var(--rose);transform-origin:left;transform:scaleX(0)}
+.no-anim .proc .line{transform:none}
+.proc h3{font-size:clamp(32px,3vw,46px);margin:10px 0}
+.proc p{color:var(--muted)}
+@media(max-width:800px){.proc{grid-template-columns:1fr}}
+/* quotes */
+.quote{font:italic 400 clamp(30px,3.6vw,56px)/1.15 var(--serif);max-width:24ch}
+.quote cite{display:block;margin-top:18px;font:600 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;font-style:normal;color:var(--muted)}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,100px)}
+@media(max-width:800px){.quotes{grid-template-columns:1fr}}
+/* booking */
+.book{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,100px);align-items:start}
+@media(max-width:900px){.book{grid-template-columns:1fr}}
+form{display:grid;gap:16px}
+label{display:grid;gap:6px;font:600 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+input,select,textarea{font:400 17px/1.4 var(--sans);color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--ink);padding:12px 2px;border-radius:0;width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--rose)}
+.map{border-radius:18px;overflow:hidden;min-height:320px;border:1px solid var(--line);margin-top:26px}
+.map iframe{width:100%;height:320px;border:0;filter:sepia(.3) saturate(.8)}
+dl{display:grid;gap:16px;margin-top:20px}dt{font:600 11px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--rose);margin-bottom:6px}
+footer{background:var(--ink);color:#CDBFB4;padding:60px var(--pad) 110px;display:grid;gap:30px}
+footer .big{font:italic 400 clamp(48px,9vw,150px)/1 var(--serif);color:var(--bg)}
+footer .row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px}
+footer a:hover{color:var(--bg)}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:55;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(35,20,15,.3)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+.gs [data-reveal]{opacity:0;transform:translateY(36px)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.gs [data-reveal]{opacity:1;transform:none}.gs .clip{clip-path:none}.js-pre .pre{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="pre" aria-hidden="true"><span>{{BUSINESS_NAME}}</span></div>
+<div class="float-img" aria-hidden="true"><img alt="" src="https://images.unsplash.com/photo-1779253688787-7d860ad39fe0?w=520&q=60&auto=format&fit=crop"></div>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#top">{{BUSINESS_NAME}}</a>
+  <nav aria-label="Main"><ul><li><a href="#menu">Services</a></li><li><a href="#looks">Looks</a></li><li><a href="#packages">Packages</a></li><li><a href="#book">Book</a></li></ul></nav>
+  <a class="btn btn-ink" data-wa="Hi, I'd like to check availability for my wedding date." href="https://wa.me/{{WHATSAPP_E164}}">Check date</a>
+</header>
+
+<main id="main">
+<section class="hero wrap" id="top">
+  <div>
+    <span class="kicker">Bridal &amp; party artistry · {{AREA}}, {{CITY}}</span>
+    <h1 class="split">Bridal looks that still feel like <em>you.</em></h1>
+    <p class="lead" data-hero-fade>{{ARTIST_NAME}} and team create bridal, engagement and party looks that photograph beautifully and last from pheras to the last dance.</p>
+    <div class="ctas" data-hero-fade>
+      <a class="btn btn-ink" data-wa="Hi, I'd like to check availability for my wedding date." href="https://wa.me/{{WHATSAPP_E164}}">Check my wedding date →</a>
+      <a class="btn btn-line" href="{{INSTAGRAM_URL}}" target="_blank" rel="noopener">See our Instagram</a>
+    </div>
+  </div>
+  <div class="hero-art">
+    <div class="arch clip" id="heroArch"><img src="https://images.unsplash.com/photo-1770747874505-67d0a43379d5?w=1000&q=65&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1770747874505-67d0a43379d5?w=600&q=60&auto=format&fit=crop 600w, https://images.unsplash.com/photo-1770747874505-67d0a43379d5?w=1000&q=65&auto=format&fit=crop 1000w" sizes="(max-width:900px) 78vw, 40vw" alt="Bride in traditional red and gold with bridal makeup" fetchpriority="high" width="1000" height="1400"></div>
+    <div class="badge" aria-hidden="true"><svg viewBox="0 0 100 100"><defs><path id="c" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs><text font-family="Manrope" font-size="9.5" letter-spacing="3.2" fill="#23140F"><textPath href="#c">BRIDAL · PARTY · HD · AIRBRUSH · HAIR · </textPath></text></svg><b>✦</b></div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track"><span>Bridal</span><span>Engagement</span><span>Reception</span><span>Sangeet</span><span>Haldi</span><span>Party</span><span>Bridal</span><span>Engagement</span><span>Reception</span><span>Sangeet</span><span>Haldi</span><span>Party</span></div></div>
+
+<section class="pad wrap" id="menu">
+  <div class="shead"><h2 class="split">The <em>menu.</em></h2><p>Every booking includes a skin-prep consult and a look plan. <!-- EDIT: match the artist's real services --></p></div>
+  <ul class="menu">
+    <li><a data-img="https://images.unsplash.com/photo-1779253688787-7d860ad39fe0?w=520&q=60&auto=format&fit=crop" data-wa="Hi, I'd like to know about bridal makeup." href="https://wa.me/{{WHATSAPP_E164}}"><span class="n">01</span><img class="thumb" loading="lazy" alt="" src="https://images.unsplash.com/photo-1779253688787-7d860ad39fe0?w=160&q=50&auto=format&fit=crop"><h3>Bridal makeup</h3><p>HD or airbrush base, lashes, draping and hair for the main day.</p><span class="arr">→</span></a></li>
+    <li><a data-img="https://images.unsplash.com/photo-1757598147902-709659de259f?w=520&q=60&auto=format&fit=crop" data-wa="Hi, I'd like to know about engagement and reception looks." href="https://wa.me/{{WHATSAPP_E164}}"><span class="n">02</span><img class="thumb" loading="lazy" alt="" src="https://images.unsplash.com/photo-1757598147902-709659de259f?w=160&q=50&auto=format&fit=crop"><h3>Engagement &amp; reception</h3><p>Softer, glowing looks designed around your outfit and lighting.</p><span class="arr">→</span></a></li>
+    <li><a data-img="https://images.unsplash.com/photo-1684868268327-7e5590bcfbd6?w=520&q=60&auto=format&fit=crop" data-wa="Hi, I'd like to know about party makeup." href="https://wa.me/{{WHATSAPP_E164}}"><span class="n">03</span><img class="thumb" loading="lazy" alt="" src="https://images.unsplash.com/photo-1684868268327-7e5590bcfbd6?w=160&q=50&auto=format&fit=crop"><h3>Party &amp; family</h3><p>For the bride's mother, sisters and friends, at the venue.</p><span class="arr">→</span></a></li>
+    <li><a data-img="https://images.unsplash.com/photo-1634449571010-02389ed0f9b0?w=520&q=60&auto=format&fit=crop" data-wa="Hi, I'd like to know about hair styling." href="https://wa.me/{{WHATSAPP_E164}}"><span class="n">04</span><img class="thumb" loading="lazy" alt="" src="https://images.unsplash.com/photo-1634449571010-02389ed0f9b0?w=160&q=50&auto=format&fit=crop"><h3>Hair styling</h3><p>Buns, braids and soft waves, with fresh or faux flowers.</p><span class="arr">→</span></a></li>
+    <li><a data-img="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=520&q=60&auto=format&fit=crop" data-wa="Hi, I'd like to know about pre-bridal skin prep." href="https://wa.me/{{WHATSAPP_E164}}"><span class="n">05</span><img class="thumb" loading="lazy" alt="" src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=160&q=50&auto=format&fit=crop"><h3>Pre-bridal prep</h3><p>A skin and hair routine planned in the weeks before the wedding.</p><span class="arr">→</span></a></li>
+  </ul>
+</section>
+
+<section class="pad wrap" id="looks" aria-labelledby="looks-h">
+  <div class="shead"><h2 id="looks-h" class="split">Recent <em>looks.</em></h2><p>Replace with the artist's own work. <!-- EDIT: use only photos the artist made, with the client's permission --></p></div>
+  <div class="look">
+    <div class="col c1" data-speed="-6"><figure class="clip"><img loading="lazy" decoding="async" width="600" height="800" src="https://images.unsplash.com/photo-1684868268327-7e5590bcfbd6?w=600&q=60&auto=format&fit=crop" alt="Bridal look with nath and jewellery"></figure><figcaption>Reception glow</figcaption></div>
+    <div class="col c2" data-speed="8"><figure class="clip"><img loading="lazy" decoding="async" width="600" height="800" src="https://images.unsplash.com/photo-1779253688787-7d860ad39fe0?w=600&q=60&auto=format&fit=crop" alt="Bride in red dupatta with traditional jewellery"></figure><figcaption>Classic red bridal</figcaption></div>
+    <div class="col c3" data-speed="-2"><figure class="clip"><img loading="lazy" decoding="async" width="600" height="800" src="https://images.unsplash.com/photo-1757598147902-709659de259f?w=600&q=60&auto=format&fit=crop" alt="Bride with mehendi and nose ring"></figure><figcaption>Soft-glam engagement</figcaption></div>
+  </div>
+</section>
+
+<section class="pad wrap" id="packages">
+  <!-- EDIT: real prices only. If the artist prefers "price on request", replace the price line with that. -->
+  <div class="shead"><h2 class="split">Packages.</h2><p>Travel within {{CITY}} included. Outstation on request.</p></div>
+  <div class="grid3">
+    <div class="pkg" data-reveal><span class="from">From</span><div class="price">₹{{PRICE_1}}</div><h3>Party</h3><ul class="muted"><li>Makeup + hair</li><li>Lashes</li><li>At the venue</li></ul><a class="btn btn-line" data-wa="Hi, I'd like to book a party look." href="https://wa.me/{{WHATSAPP_E164}}">Enquire</a></div>
+    <div class="pkg feat" data-reveal><span class="from">From</span><div class="price">₹{{PRICE_2}}</div><h3>Bridal</h3><ul class="muted"><li>Trial session</li><li>HD or airbrush</li><li>Draping + hair + touch-ups</li></ul><a class="btn" style="background:var(--bg);color:var(--ink)" data-wa="Hi, I'd like to book bridal makeup." href="https://wa.me/{{WHATSAPP_E164}}">Check my date</a></div>
+    <div class="pkg" data-reveal><span class="from">From</span><div class="price">₹{{PRICE_3}}</div><h3>All events</h3><ul class="muted"><li>Haldi to reception</li><li>Family add-ons</li><li>One artist lead throughout</li></ul><a class="btn btn-line" data-wa="Hi, I'd like a package for all wedding events." href="https://wa.me/{{WHATSAPP_E164}}">Enquire</a></div>
+  </div>
+</section>
+
+<section class="pad wrap" aria-labelledby="proc-h">
+  <div class="shead"><h2 id="proc-h" class="split">How it <em>works.</em></h2></div>
+  <div class="proc"><i class="line"></i>
+    <div data-reveal><span class="kicker">01</span><h3>Trial</h3><p>We try your look with your outfit photos and jewellery in mind.</p></div>
+    <div data-reveal><span class="kicker">02</span><h3>Look plan</h3><p>A written plan for each event: base, eyes, lips, hair and timings.</p></div>
+    <div data-reveal><span class="kicker">03</span><h3>The day</h3><p>We arrive early, stay for touch-ups and keep the schedule calm.</p></div>
+  </div>
+</section>
+
+<section class="pad wrap" aria-label="Reviews">
+  <!-- EDIT: two real reviews from Google or Instagram (with permission). Delete this section if none. -->
+  <div class="quotes">
+    <blockquote class="quote" data-reveal>“{{REVIEW_1_TEXT}}”<cite>{{REVIEW_1_NAME}}</cite></blockquote>
+    <blockquote class="quote" data-reveal>“{{REVIEW_2_TEXT}}”<cite>{{REVIEW_2_NAME}}</cite></blockquote>
+  </div>
+</section>
+
+<section class="pad wrap book" id="book">
+  <div>
+    <span class="kicker">Bookings</span>
+    <h2 class="split" style="font-size:clamp(44px,6vw,96px);margin:16px 0 20px">Tell us your <em>date.</em></h2>
+    <p class="muted">Popular wedding dates fill early. Send your details and we'll reply on WhatsApp.</p>
+    <dl><div><dt>Studio</dt><dd>{{ADDRESS}}</dd></div><div><dt>Hours</dt><dd>{{HOURS}}</dd></div><div><dt>Phone</dt><dd><a href="tel:+{{PHONE_E164}}">{{PHONE}}</a></dd></div></dl>
+    <div class="map"><iframe title="Map to {{BUSINESS_NAME}}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q={{MAP_QUERY}}&amp;output=embed"></iframe></div>
+  </div>
+  <form id="bookForm" data-reveal>
+    <label>Your name<input name="name" required autocomplete="name"></label>
+    <label>Event date<input name="date" type="date" required></label>
+    <label>Event<select name="event"><option>Wedding</option><option>Engagement</option><option>Reception</option><option>Sangeet / Mehendi</option><option>Party</option></select></label>
+    <label>Venue / area<input name="venue" autocomplete="address-level2"></label>
+    <label>Anything else<textarea name="msg" rows="3"></textarea></label>
+    <button class="btn btn-ink" type="submit" style="border:0;cursor:pointer;justify-self:start">Send on WhatsApp →</button>
+    <p class="muted" style="font-size:13px">This opens WhatsApp with your message. Nothing is stored on this website.</p>
+  </form>
+</section>
+</main>
+
+<footer>
+  <div class="big">{{BUSINESS_NAME}}</div>
+  <div class="row"><span>© <span id="yr">2026</span> {{BUSINESS_NAME}} · {{CITY}}</span><span><a href="{{INSTAGRAM_URL}}" target="_blank" rel="noopener">Instagram</a> · <a href="mailto:{{EMAIL}}">{{EMAIL}}</a></span><span>Website by {{CREDIT}}</span></div>
+</footer>
+<a class="wa-float" data-wa="Hi, I'd like to check availability for my wedding date." href="https://wa.me/{{WHATSAPP_E164}}" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5.1 10 10 5.2 16 5.2S26.9 10 26.9 15.9 22 26.4 16 26.4zm6-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script>
+window.addEventListener('DOMContentLoaded', () => {
+  const WA = '{{WHATSAPP_E164}}';
+  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const FINE = matchMedia('(hover:hover) and (pointer:fine)').matches;
+  const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  $('#yr').textContent = new Date().getFullYear();
+  $$('[data-wa]').forEach(a => a.href = `https://wa.me/${WA}?text=${encodeURIComponent(a.dataset.wa)}`);
+  const nav = $('#nav'); const ns = () => nav.classList.toggle('scrolled', scrollY > 40); addEventListener('scroll', ns, { passive: true }); ns();
+
+  // booking form -> WhatsApp (no backend needed)
+  $('#bookForm').addEventListener('submit', e => { e.preventDefault(); const f = new FormData(e.target);
+    const msg = `Hi! I'd like to check availability.\nName: ${f.get('name')}\nEvent: ${f.get('event')}\nDate: ${f.get('date')}\nVenue: ${f.get('venue') || '-'}\n${f.get('msg') || ''}`;
+    window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener'); });
+
+  const pre0 = $('.pre');
+  if (!(window.gsap && window.ScrollTrigger)) { document.documentElement.classList.add('no-anim'); pre0 && pre0.remove(); return; }
+  gsap.registerPlugin(ScrollTrigger);
+  document.documentElement.classList.add('gs');
+  if (RM) { document.documentElement.classList.add('no-anim'); pre0 && pre0.remove(); return; }
+
+  let lenis;
+  if (window.Lenis) { lenis = new Lenis({ lerp: .09 }); lenis.on('scroll', ScrollTrigger.update); gsap.ticker.add(t => lenis.raf(t * 1000)); gsap.ticker.lagSmoothing(0);
+    $$('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const t = $(a.getAttribute('href')); if (t) { e.preventDefault(); lenis.scrollTo(t, { offset: -70 }); } })); }
+
+  function split(el) { const label = el.textContent.replace(/\s+/g, ' ').trim();
+    const walk = node => [...node.childNodes].forEach(n => { if (n.nodeType === 3) { const f = document.createDocumentFragment();
+      n.textContent.split(/(\s+)/).forEach(p => { if (!p) return; if (/^\s+$/.test(p)) { f.appendChild(document.createTextNode(' ')); return; }
+        const o = document.createElement('span'); o.className = 'sw'; o.setAttribute('aria-hidden', 'true'); const i = document.createElement('span'); i.textContent = p; o.appendChild(i); f.appendChild(o); });
+      n.replaceWith(f); } else if (n.nodeType === 1) walk(n); });
+    walk(el); el.setAttribute('aria-label', label); return $$('.sw>span', el); }
+
+  // preloader: once per session, max ~1.6 s
+  const heroWords = split($('.hero h1'));
+  const intro = gsap.timeline({ paused: true, defaults: { ease: 'expo.out' } })
+    .to('#heroArch', { clipPath: 'inset(0% 0 0 0)', duration: 1.6, ease: 'expo.inOut' }, 0)
+    .to('#heroArch img', { scale: 1, duration: 2.2 }, .2)
+    .from(heroWords, { yPercent: 120, duration: 1.2, stagger: .07 }, .3)
+    .from('.hero .kicker, [data-hero-fade]', { autoAlpha: 0, y: 24, duration: 1, stagger: .1 }, .7)
+    .from('.badge', { scale: 0, rotate: -90, duration: 1.2, ease: 'back.out(1.6)' }, 1);
+  if (document.documentElement.classList.contains('js-pre')) {
+    try { sessionStorage.setItem('seenPre', 1); } catch (e) {}
+    const pre = $('.pre'), letters = $('.pre span');
+    letters.innerHTML = [...letters.textContent].map(c => `<i>${c === ' ' ? '&nbsp;' : c.replace(/[<&]/g, '')}</i>`).join('');
+    gsap.set(pre, { animation: 'none' });
+    gsap.timeline({ onComplete: () => { pre.remove(); } })
+      .from('.pre i', { yPercent: 110, duration: .7, stagger: .025, ease: 'power3.out' })
+      .to('.pre i', { yPercent: -110, duration: .5, stagger: .015, ease: 'power3.in' }, '+=.25')
+      .to(pre, { clipPath: 'inset(0 0 100% 0)', duration: .8, ease: 'expo.inOut' }, '-=.15')
+      .add(() => intro.play(), '-=.5');
+  } else { pre0 && pre0.remove(); intro.play(); }
+
+  // headings
+  $$('.split').forEach(h => { if (h.closest('.hero')) return; const w = split(h);
+    gsap.from(w, { yPercent: 120, duration: 1.2, ease: 'expo.out', stagger: .06, scrollTrigger: { trigger: h, start: 'top 85%', once: true } }); });
+  // clip-path image reveals
+  $$('.look .clip').forEach(f => gsap.to(f, { clipPath: 'inset(0% 0 0 0)', duration: 1.4, ease: 'expo.inOut', scrollTrigger: { trigger: f, start: 'top 85%', once: true } }));
+  ScrollTrigger.batch('[data-reveal]', { start: 'top 88%', once: true, onEnter: b => gsap.to(b, { autoAlpha: 1, y: 0, duration: 1, ease: 'power3.out', stagger: .12 }) });
+  // process line draws with scroll
+  gsap.to('.proc .line', { scaleX: 1, ease: 'none', scrollTrigger: { trigger: '.proc', start: 'top 80%', end: 'bottom 60%', scrub: true } });
+  // lookbook columns move at different speeds (desktop)
+  gsap.matchMedia().add('(min-width: 801px)', () => {
+    $$('.look .col').forEach(c => gsap.to(c, { yPercent: +c.dataset.speed, ease: 'none', scrollTrigger: { trigger: '.look', start: 'top bottom', end: 'bottom top', scrub: true } }));
+  });
+  // hover image that follows the cursor on the menu
+  if (FINE) {
+    const fi = $('.float-img'), img = $('img', fi);
+    const fx = gsap.quickTo(fi, 'x', { duration: .5, ease: 'power3' }), fy = gsap.quickTo(fi, 'y', { duration: .5, ease: 'power3' });
+    $('.menu').addEventListener('mousemove', e => { fx(e.clientX + 30); fy(e.clientY - 170); });
+    $$('.menu a').forEach(a => { a.addEventListener('mouseenter', () => { img.src = a.dataset.img; gsap.to(fi, { autoAlpha: 1, scale: 1, rotate: -4, duration: .4 }); });
+      a.addEventListener('mouseleave', () => gsap.to(fi, { autoAlpha: 0, scale: .8, rotate: 0, duration: .3 })); });
+  }
+});
+</script>
+</body>
+</html>
