@@ -36,7 +36,7 @@ motion-website/
 1. Get the files onto the phone:
    ```bash
    pkg install git
-   git clone https://github.com/<your-username>/motion-website.git
+   git clone https://github.com/ishanttegor7-png/motion-website.git
    ```
 2. Copy the folder to **one** of these places:
    - **This project only** (workspace skill): inside your project folder
